@@ -36,7 +36,7 @@ def main():
     parser = argparse.ArgumentParser(description='Send goal to ego_planner')
     parser.add_argument('--x', type=float, default=-2.0)
     parser.add_argument('--y', type=float, default=2.0)
-    parser.add_argument('--z', type=float, default=0.5)
+    parser.add_argument('--z', type=float, default=0.8)
 
     # Also support positional args: send_goal.py x y z
     args, positional = parser.parse_known_args()
@@ -45,7 +45,7 @@ def main():
         coords = [float(v) for v in positional]
         x = coords[0] if len(coords) > 0 else 0.0
         y = coords[1] if len(coords) > 1 else 0.0
-        z = coords[2] if len(coords) > 2 else 1.0
+        z = coords[2] if len(coords) > 2 else 0.8
     else:
         if args.x is None or args.y is None:
             parser.error("Provide x and y coordinates (positional or --x/--y flags)")
