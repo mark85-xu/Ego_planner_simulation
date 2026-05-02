@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/pkgconfig/ego_planner_v2.pc

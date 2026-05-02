@@ -1,0 +1,11 @@
+Symlinking /home/lhxusang/catkin_ws/devel/share/lqr_controller/cmake/lqr_controllerConfig-version.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/share/lqr_controller/cmake/lqr_controllerConfig.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/share/lqr_controller/docs/LqrControllerConfig.wikidoc
+Symlinking /home/lhxusang/catkin_ws/devel/share/lqr_controller/docs/LqrControllerConfig-usage.dox
+Symlinking /home/lhxusang/catkin_ws/devel/share/lqr_controller/docs/LqrControllerConfig.dox
+Symlinking /home/lhxusang/catkin_ws/devel/include/lqr_controller/LqrControllerConfig.h
+Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/lqr_controller.pc
+Symlinking /home/lhxusang/catkin_ws/devel/lib/lqr_controller/lqr_controller_node
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/lqr_controller/__init__.py
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/lqr_controller/cfg/__init__.py
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/lqr_controller/cfg/LqrControllerConfig.py

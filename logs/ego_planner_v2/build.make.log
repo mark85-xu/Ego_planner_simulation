@@ -1,0 +1,4 @@
+[ 13%] Built target traj2odom_node
+[ 73%] Built target ego_planner_node_v2
+[ 86%] Built target traj_server_v2
+[100%] Built target bridge_node_udp

@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/controller_msgs/lib/python3/dist-packages/controller_msgs/msg/__init__.py

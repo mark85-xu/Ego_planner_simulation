@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2
+
+Name: ego_planner_v2
+Description: Description of ego_planner_v2
+Version: 0.0.0
+Cflags: -I/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/include
+Libs: -L${prefix}/lib -lego_planner_v2
+Requires: message_runtime

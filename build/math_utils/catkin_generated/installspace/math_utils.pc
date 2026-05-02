@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/install
+
+Name: math_utils
+Description: Description of math_utils
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 

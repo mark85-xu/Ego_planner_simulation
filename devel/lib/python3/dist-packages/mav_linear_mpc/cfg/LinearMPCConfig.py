@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/mav_linear_mpc/lib/python3/dist-packages/mav_linear_mpc/cfg/LinearMPCConfig.py

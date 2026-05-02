@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/pid_controller
+
+Name: pid_controller
+Description: Description of pid_controller
+Version: 0.0.0
+Cflags: -I/home/lhxusang/catkin_ws/devel/.private/pid_controller/include -I/home/lhxusang/catkin_ws/src/OpenDrone/controller/pid_controller/include
+Libs: -L${prefix}/lib -lpid_controller
+Requires: geometry_msgs mavros_msgs nav_msgs roscpp rospy std_msgs

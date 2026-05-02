@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/airfar_planner/share/common-lisp/ros/airfar_planner/msg/airfar_planner-msg.asd

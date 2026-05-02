@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/opendrone
+
+Name: opendrone
+Description: Description of opendrone
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

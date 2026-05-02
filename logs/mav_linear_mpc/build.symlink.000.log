@@ -1,0 +1,13 @@
+Symlinking /home/lhxusang/catkin_ws/devel/share/mav_linear_mpc/cmake/mav_linear_mpcConfig.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/share/mav_linear_mpc/cmake/mav_linear_mpcConfig-version.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/share/mav_linear_mpc/docs/LinearMPCConfig.wikidoc
+Symlinking /home/lhxusang/catkin_ws/devel/share/mav_linear_mpc/docs/LinearMPCConfig.dox
+Symlinking /home/lhxusang/catkin_ws/devel/share/mav_linear_mpc/docs/LinearMPCConfig-usage.dox
+Symlinking /home/lhxusang/catkin_ws/devel/include/mav_linear_mpc/LinearMPCConfig.h
+Symlinking /home/lhxusang/catkin_ws/devel/lib/libmav_linear_mpc.so
+Symlinking /home/lhxusang/catkin_ws/devel/lib/libcvxgen_solver.so
+Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/mav_linear_mpc.pc
+Symlinking /home/lhxusang/catkin_ws/devel/lib/mav_linear_mpc/mav_linear_mpc_node
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/mav_linear_mpc/__init__.py
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/mav_linear_mpc/cfg/LinearMPCConfig.py
+Symlinking /home/lhxusang/catkin_ws/devel/lib/python3/dist-packages/mav_linear_mpc/cfg/__init__.py

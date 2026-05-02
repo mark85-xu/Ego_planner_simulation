@@ -1,0 +1,5 @@
+OpenDrone/utils/waypoint_generator
+/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig-version.cmake /home/lhxusang/catkin_ws/devel/share/waypoint_generator/cmake/waypoint_generatorConfig-version.cmake
+/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig.cmake /home/lhxusang/catkin_ws/devel/share/waypoint_generator/cmake/waypoint_generatorConfig.cmake
+/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/lib/pkgconfig/waypoint_generator.pc /home/lhxusang/catkin_ws/devel/lib/pkgconfig/waypoint_generator.pc
+/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/lib/waypoint_generator/waypoint_generator /home/lhxusang/catkin_ws/devel/lib/waypoint_generator/waypoint_generator

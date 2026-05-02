@@ -1,0 +1,6 @@
+[ 10%] Built target bridge_node
+[ 15%] Building CXX object CMakeFiles/traj_server.dir/src/plan_manage/traj_server.cpp.o
+[ 25%] Built target obj_generator
+[ 90%] Built target ego_planner_node
+[ 95%] Linking CXX executable /home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/traj_server
+[100%] Built target traj_server

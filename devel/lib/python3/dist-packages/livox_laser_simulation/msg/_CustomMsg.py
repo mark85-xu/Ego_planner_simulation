@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/livox_laser_simulation/lib/python3/dist-packages/livox_laser_simulation/msg/_CustomMsg.py

@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/camera_pose_publisher.py

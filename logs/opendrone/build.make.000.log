@@ -1,0 +1,40 @@
+[35m[1mScanning dependencies of target depth_camera_processor[0m
+[  5%] [32mBuilding CXX object CMakeFiles/depth_camera_processor.dir/src/depth_camera_processor.cpp.o[0m
+[35m[1mScanning dependencies of target rect_other[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/rect_other.dir/src/basic_example/rect_other.cpp.o[0m
+[ 15%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/rect_other[0m
+[ 15%] Built target rect_other
+[ 20%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/depth_camera_processor[0m
+[ 20%] Built target depth_camera_processor
+[35m[1mScanning dependencies of target rect_with_yaw[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/rect_with_yaw.dir/src/basic_example/rect_with_yaw.cpp.o[0m
+[35m[1mScanning dependencies of target off_node_rc[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/off_node_rc.dir/src/basic_example/off_node_rc.cpp.o[0m
+[35m[1mScanning dependencies of target offb_node[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/offb_node.dir/src/basic_example/offb_node.cpp.o[0m
+[35m[1mScanning dependencies of target off_node[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/off_node.dir/src/basic_example/off_node.cpp.o[0m
+[ 45%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/off_node_rc[0m
+[ 50%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/offb_node[0m
+[ 50%] Built target off_node_rc
+[35m[1mScanning dependencies of target rect[0m
+[ 55%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/rect_with_yaw[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/rect.dir/src/basic_example/rect.cpp.o[0m
+[ 60%] Built target offb_node
+[35m[1mScanning dependencies of target waypoint[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/waypoint.dir/src/basic_example/waypoint.cpp.o[0m
+[ 65%] Built target rect_with_yaw
+[35m[1mScanning dependencies of target rect_rc[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/rect_rc.dir/src/basic_example/rect_rc.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/off_node[0m
+[ 80%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/rect[0m
+[ 80%] Built target off_node
+[35m[1mScanning dependencies of target trigger_land[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/trigger_land.dir/src/trigger_land.cpp.o[0m
+[ 90%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/rect_rc[0m
+[ 90%] Built target rect
+[ 95%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/waypoint[0m
+[ 95%] Built target rect_rc
+[ 95%] Built target waypoint
+[100%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/trigger_land[0m
+[100%] Built target trigger_land

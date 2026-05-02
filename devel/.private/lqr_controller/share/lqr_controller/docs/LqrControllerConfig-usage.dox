@@ -1,0 +1,21 @@
+\subsubsection usage Usage
+\verbatim
+<node name="lqr_controller" pkg="lqr_controller" type="lqr_controller">
+  <param name="Q_pos_x" type="double" value="100.0" />
+  <param name="Q_pos_y" type="double" value="100.0" />
+  <param name="Q_pos_z" type="double" value="50.0" />
+  <param name="Q_orient_w" type="double" value="0.5" />
+  <param name="Q_orient_x" type="double" value="0.5" />
+  <param name="Q_orient_y" type="double" value="0.5" />
+  <param name="Q_orient_z" type="double" value="5.0" />
+  <param name="Q_vel_x" type="double" value="5.0" />
+  <param name="Q_vel_y" type="double" value="5.0" />
+  <param name="Q_vel_z" type="double" value="3.0" />
+  <param name="R_rate_x" type="double" value="15.0" />
+  <param name="R_rate_y" type="double" value="15.0" />
+  <param name="R_rate_z" type="double" value="10.0" />
+  <param name="R_thrust" type="double" value="0.4" />
+  <param name="lqr_control_type" type="int" value="0" />
+</node>
+\endverbatim
+

@@ -1,0 +1,32 @@
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  334 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  360 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  334 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  360 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/grid_map.cpp: In member function ‘void GridMap::raycastProcess()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/grid_map.cpp:379:7: warning: unused variable ‘times_save’ [-Wunused-variable]
+  379 |   int times_save = md_.proj_points_cnt;
+      |       ^~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/obj_predictor.cpp: In member function ‘void fast_planner::ObjHistory::poseCallback(const PoseStampedConstPtr&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/obj_predictor.cpp:56:23: warning: comparison of integer expressions of different signedness: ‘std::__cxx11::list<Eigen::Matrix<double, 4, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+   56 |   if (history_.size() > queue_size_) history_.pop_front();
+      |       ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/traj_utils/planning_visualization.cpp: In member function ‘void ego_planner::PlanningVisualization::displayMultiInitPathList(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_swarm/src/traj_utils/planning_visualization.cpp:186:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  186 |     for ( int id=0; id<init_trajs.size(); id++ )
+      |                     ~~^~~~~~~~~~~~~~~~~~

@@ -1,0 +1,4 @@
+Symlinking /home/lhxusang/catkin_ws/devel/share/pose_utils/cmake/pose_utilsConfig-version.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/share/pose_utils/cmake/pose_utilsConfig.cmake
+Symlinking /home/lhxusang/catkin_ws/devel/lib/libpose_utils.so
+Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/pose_utils.pc

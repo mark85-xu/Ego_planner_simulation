@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/airfar_planner/lib/python3/dist-packages/airfar_planner/msg/_NavNode.py

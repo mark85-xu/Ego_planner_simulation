@@ -1,0 +1,349 @@
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp: In member function ‘void fast_planner::KinoReplanFSM::execFSMCallback(const ros::TimerEvent&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:133:10: warning: enumeration value ‘REPLAN_NEW’ not handled in switch [-Wswitch]
+  133 |   switch (exec_state_) {
+      |          ^
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp: In member function ‘void fast_planner::KinoReplanFSM::checkCollisionCallback(const ros::TimerEvent&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:242:23: warning: unused variable ‘new_goal’ [-Wunused-variable]
+  242 |       bool            new_goal = false;
+      |                       ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp: In member function ‘void fast_planner::TopoReplanFSM::execFSMCallback(const ros::TimerEvent&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:218:25: warning: variable ‘start_pos’ set but not used [-Wunused-but-set-variable]
+  218 |         Eigen::Vector3d start_pos = info->start_pos_;
+      |                         ^~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp: In member function ‘void fast_planner::TopoReplanFSM::checkCollisionCallback(const ros::TimerEvent&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:298:20: warning: unused variable ‘new_goal’ [-Wunused-variable]
+  298 |       bool         new_goal = false;
+      |                    ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp: In member function ‘bool fast_planner::TopoReplanFSM::callSearchAndOptimization()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:371:50: warning: no return statement in function returning non-void [-Wreturn-type]
+  371 | bool TopoReplanFSM::callSearchAndOptimization() {}
+      |                                                  ^
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::initPlanModules(ros::NodeHandle&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:49:83: warning: unused variable ‘use_active_perception’ [-Wunused-variable]
+   49 |   bool use_geometric_path, use_kinodynamic_path, use_topo_path, use_optimization, use_active_perception;
+      |                                                                                   ^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘bool fast_planner::FastPlannerManager::kinodynamicReplan(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:146:19: warning: variable ‘init_pos’ set but not used [-Wunused-but-set-variable]
+  146 |   Eigen::Vector3d init_pos = start_pt;
+      |                   ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:147:19: warning: variable ‘init_vel’ set but not used [-Wunused-but-set-variable]
+  147 |   Eigen::Vector3d init_vel = start_vel;
+      |                   ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:148:19: warning: variable ‘init_acc’ set but not used [-Wunused-but-set-variable]
+  148 |   Eigen::Vector3d init_acc = start_acc;
+      |                   ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘bool fast_planner::FastPlannerManager::planGlobalTraj(const Vector3d&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:266:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  266 |   for (int i = 0; i < points.size() - 1; ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘bool fast_planner::FastPlannerManager::topoReplan(bool)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:377:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  377 |       for (int i = 0; i < select_paths.size(); ++i) {
+      |                       ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:383:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  383 |       for (int i = 0; i < select_paths.size(); ++i) optimize_threads[i].join();
+      |                       ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::refineTraj(fast_planner::NonUniformBspline&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:411:13: warning: unused variable ‘max_iter’ [-Wunused-variable]
+  411 |   const int max_iter = 1;
+      |             ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::reparamBspline(fast_planner::NonUniformBspline&, double, Eigen::MatrixXd&, double&, double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:439:10: warning: unused variable ‘prev_num’ [-Wunused-variable]
+  439 |   int    prev_num    = bspline.getControlPoint().rows();
+      |          ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::optimizeTopoBspline(double, double, std::vector<Eigen::Matrix<double, 3, 1> >, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:484:23: warning: comparison of integer expressions of different signedness: ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  484 |   if (guide_pt.size() != int(ctrl_pts.rows()) - 6) ROS_WARN("what guide");
+      |       ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::planYaw(const Vector3d&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:671:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  671 |   for (int i = 0; i < waypts.size(); ++i) path_yaw.push_back(waypts[i][0]);
+      |                   ~~^~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_env/obj_predictor.cpp: In member function ‘void fast_planner::ObjHistory::poseCallback(const PoseStampedConstPtr&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_env/obj_predictor.cpp:53:23: warning: comparison of integer expressions of different signedness: ‘std::__cxx11::list<Eigen::Matrix<double, 4, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+   53 |   if (history_.size() > queue_size_) history_.pop_front();
+      |       ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp: In member function ‘void fast_planner::FastPlannerManager::findCollisionRange(std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:587:19: warning: ‘t_e’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  587 |   sn = ceil((t_mp - t_e) / dt);
+      |             ~~~~~~^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_env/edt_environment.cpp: In member function ‘double fast_planner::EDTEnvironment::minDistToAllBox(const Vector3d&, const double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_env/edt_environment.cpp:66:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::PolynomialPrediction>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   66 |   for (int i = 0; i < obj_prediction_->size(); i++) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp: In member function ‘bool fast_planner::NonUniformBspline::checkFeasibility(bool)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:186:10: warning: unused variable ‘ratio’ [-Wunused-variable]
+  186 |   double ratio = max(max_vel / limit_vel_, sqrt(fabs(max_acc) / limit_acc_));
+      |          ^~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp: In member function ‘void fast_planner::BsplineOptimizer::optimize()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:181:19: warning: unused variable ‘result’ [-Wunused-variable]
+  181 |     nlopt::result result = opt.optimize(q, final_cost);
+      |                   ^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp: In member function ‘void fast_planner::BsplineOptimizer::calcSmoothnessCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:207:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  207 |   for (int i = 0; i < q.size() - order_; i++) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp: In member function ‘void fast_planner::BsplineOptimizer::calcFeasibilityCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:258:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  258 |   for (int i = 0; i < q.size() - 1; i++) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:274:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  274 |   for (int i = 0; i < q.size() - 2; i++) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp: In member function ‘void fast_planner::BsplineOptimizer::calcWaypointsCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:320:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  320 |   for (int i = 0; i < waypoints_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp: In member function ‘int fast_planner::KinodynamicAstar::search(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, bool, bool, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:171:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  171 |     for (int i = 0; i < inputs.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:172:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  172 |       for (int j = 0; j < durations.size(); ++j)
+      |                       ~~^~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:239:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::PathNode*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  239 |         for (int j = 0; j < tmp_expand_nodes.size(); ++j)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:77:15: warning: unused variable ‘neighbor’ [-Wunused-variable]
+   77 |   PathNodePtr neighbor = NULL;
+      |               ^~~~~~~~
+In file included from /home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:25:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h: In instantiation of ‘std::size_t fast_planner::matrix_hash<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 3, 1>; std::size_t = long unsigned int]’:
+/usr/include/c++/9/bits/hashtable_policy.h:1384:16:   required from ‘std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int]’
+/usr/include/c++/9/bits/hashtable.h:1452:19:   required from ‘std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 3, 1> >; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 3, 1>]’
+/usr/include/c++/9/bits/unordered_map.h:922:29:   required from ‘std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Tp = fast_planner::PathNode*; _Hash = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 3, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 3, 1>]’
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:89:34:   required from here
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:60:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<int, 3, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+   60 |     for (size_t i = 0; i < matrix.size(); ++i) {
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h: In instantiation of ‘std::size_t fast_planner::matrix_hash<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 4, 1>; std::size_t = long unsigned int]’:
+/usr/include/c++/9/bits/hashtable_policy.h:1384:16:   required from ‘std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int]’
+/usr/include/c++/9/bits/hashtable.h:1452:19:   required from ‘std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 4, 1> >; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 4, 1>]’
+/usr/include/c++/9/bits/unordered_map.h:922:29:   required from ‘std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Tp = fast_planner::PathNode*; _Hash = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 4, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 4, 1>]’
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:94:72:   required from here
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:60:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<int, 4, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp: In function ‘PolynomialTraj fastLine4deg(Eigen::Vector3d, Eigen::Vector3d, double, double, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:201:10: warning: unused variable ‘len’ [-Wunused-variable]
+  201 |   double len = disp.norm();
+      |          ^~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:202:19: warning: variable ‘dir’ set but not used [-Wunused-but-set-variable]
+  202 |   Eigen::Vector3d dir = disp.normalized();
+      |                   ^~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:205:7: warning: variable ‘max_id’ set but not used [-Wunused-but-set-variable]
+  205 |   int max_id = -1;
+      |       ^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp: In member function ‘int fast_planner::Astar::search(Eigen::Vector3d, Eigen::Vector3d, bool, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:153:18: warning: unused variable ‘time_to_goal’ [-Wunused-variable]
+  153 |           double time_to_goal, tmp_g_score, tmp_f_score;
+      |                  ^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:49:10: warning: unused variable ‘time_to_goal’ [-Wunused-variable]
+   49 |   double time_to_goal;
+      |          ^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:67:11: warning: unused variable ‘neighbor’ [-Wunused-variable]
+   67 |   NodePtr neighbor = NULL;
+      |           ^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp: In member function ‘std::vector<Eigen::Matrix<double, 3, 1> > fast_planner::Astar::getPath()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:230:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::Node*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  230 |   for (int i = 0; i < path_nodes_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp: In member function ‘int fast_planner::Astar::timeToIndex(double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:328:7: warning: unused variable ‘idx’ [-Wunused-variable]
+  328 |   int idx = floor((time - time_origin_) * inv_time_resolution_);
+      |       ^~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:329:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  329 | }
+      | ^
+In file included from /home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:26:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h: In instantiation of ‘std::size_t fast_planner::matrix_hash0<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 3, 1>; std::size_t = long unsigned int]’:
+/usr/include/c++/9/bits/hashtable_policy.h:1384:16:   required from ‘std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int]’
+/usr/include/c++/9/bits/hashtable.h:1452:19:   required from ‘std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 3, 1> >; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 3, 1>]’
+/usr/include/c++/9/bits/unordered_map.h:922:29:   required from ‘std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Tp = fast_planner::Node*; _Hash = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 3, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 3, 1>]’
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:108:34:   required from here
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:81:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<int, 3, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+   81 |     for (size_t i = 0; i < matrix.size(); ++i) {
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h: In instantiation of ‘std::size_t fast_planner::matrix_hash0<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 4, 1>; std::size_t = long unsigned int]’:
+/usr/include/c++/9/bits/hashtable_policy.h:1384:16:   required from ‘std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int]’
+/usr/include/c++/9/bits/hashtable.h:1452:19:   required from ‘std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 4, 1> >; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 4, 1>]’
+/usr/include/c++/9/bits/unordered_map.h:922:29:   required from ‘std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Tp = fast_planner::Node*; _Hash = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 4, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 4, 1>]’
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:112:80:   required from here
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:81:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<int, 4, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+In file included from /home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:26:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.h: In constructor ‘fast_planner::TopoIterator::TopoIterator(std::vector<int>)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.h:60:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   60 |     for (int i = 0; i < path_nums_.size(); ++i) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘bool fast_planner::TopologyPRM::needConnection(fast_planner::GraphNode::Ptr, fast_planner::GraphNode::Ptr, Eigen::Vector3d)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:237:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  237 |   for (int i = 0; i < g1->neighbors_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:238:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  238 |     for (int j = 0; j < g2->neighbors_.size(); ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:236:8: warning: unused variable ‘has_connect’ [-Wunused-variable]
+  236 |   bool has_connect = false;
+      |        ^~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::pruneEquivalent(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:326:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  326 |   for (int i = 1; i < paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:330:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  330 |     for (int j = 0; j < exist_paths_id.size(); ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:346:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  346 |   for (int i = 0; i < exist_paths_id.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::selectShortPaths(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:381:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  381 |   for (int i = 0; i < short_paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:385:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  385 |   for (int i = 0; i < short_paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘int fast_planner::TopologyPRM::shortestPath(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:423:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  423 |   for (int i = 0; i < paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘double fast_planner::TopologyPRM::pathLength(const std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:436:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  436 |   for (int i = 0; i < path.size() - 1; ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<Eigen::Matrix<double, 3, 1> > fast_planner::TopologyPRM::discretizePath(const std::vector<Eigen::Matrix<double, 3, 1> >&, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:446:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  446 |   for (int i = 0; i < path.size() - 1; ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:462:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  462 |     for (int j = 0; j < len_list.size() - 1; ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘void fast_planner::TopologyPRM::shortcutPath(std::vector<Eigen::Matrix<double, 3, 1> >, int, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:501:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  501 |     for (int i = 1; i < dis_path.size(); ++i) {
+      |                     ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘void fast_planner::TopologyPRM::shortcutPaths()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:535:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  535 |     for (int i = 0; i < raw_paths_.size(); ++i) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:538:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  538 |     for (int i = 0; i < raw_paths_.size(); ++i) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:542:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  542 |     for (int i = 0; i < raw_paths_.size(); ++i) shortcutPath(raw_paths_[i], i);
+      |                     ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<Eigen::Matrix<double, 3, 1> > fast_planner::TopologyPRM::discretizePath(std::vector<Eigen::Matrix<double, 3, 1> >)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:569:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  569 |   for (int i = 0; i < path.size() - 1; ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:575:11: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  575 |     if (i != path.size() - 2) dis_path.pop_back();
+      |         ~~^~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::discretizePaths(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:584:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  584 |   for (int i = 0; i < path.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘Eigen::Vector3d fast_planner::TopologyPRM::getOrthoPoint(const std::vector<Eigen::Matrix<double, 3, 1> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:604:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  604 |   for (int i = 1; i < path.size() - 1; ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::searchPaths()’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:629:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  629 |   for (int i = 0; i < raw_paths_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:639:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  639 |     for (int j = 0; j < path_list[i].size(); ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:641:35: warning: comparison of integer expressions of different signedness: ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  641 |       if (filter_raw_paths.size() >= max_raw_path2_) {
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘void fast_planner::TopologyPRM::depthFirstSearch(std::vector<std::shared_ptr<fast_planner::GraphNode> >&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:658:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  658 |   for (int i = 0; i < cur->neighbors_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:663:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  663 |       for (int j = 0; j < vis.size(); ++j) {
+      |                       ~~^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:669:29: warning: comparison of integer expressions of different signedness: ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  669 |       if (raw_paths_.size() >= max_raw_path_) return;
+      |           ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:675:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  675 |   for (int i = 0; i < cur->neighbors_.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:681:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  681 |     for (int j = 0; j < vis.size(); ++j) {
+      |                     ~~^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:692:27: warning: comparison of integer expressions of different signedness: ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  692 |     if (raw_paths_.size() >= max_raw_path_) return;
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp: In member function ‘bool fast_planner::TopologyPRM::triangleVisib(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:715:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  715 |   for (int i = 0; i < pts.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp: In member function ‘double fast_planner::Astar::getDiagHeu(Eigen::Vector3d, Eigen::Vector3d)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:256:25: warning: ‘h’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  256 |   return tie_breaker_ * h;
+      |                         ^
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawBsplinesPhase1(std::vector<fast_planner::NonUniformBspline>&, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:181:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::NonUniformBspline>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  181 |   for (int i = 0; i < bsplines.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawBsplinesPhase2(std::vector<fast_planner::NonUniformBspline>&, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:196:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::NonUniformBspline>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  196 |   for (int i = 0; i < bsplines.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawTopoGraph(std::__cxx11::list<std::shared_ptr<fast_planner::GraphNode> >&, double, double, const Vector4d&, const Vector4d&, const Vector4d&, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:257:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  257 |     for (int k = 0; k < (*iter)->neighbors_.size(); ++k) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawTopoPathsPhase2(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:279:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  279 |   for (int i = 0; i < paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:282:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  282 |     for (int j = 0; j < paths[i].size() - 1; ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawTopoPathsPhase1(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:303:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  303 |   for (int i = 0; i < paths.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:306:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<double, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  306 |     for (int j = 0; j < paths[i].size() - 1; ++j) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawPrediction(fast_planner::ObjPrediction, double, const Vector4d&, int)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:341:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<fast_planner::PolynomialPrediction>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  341 |   for (int i = 0; i < pred->size(); i++) {
+      |                   ~~^~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘void fast_planner::PlanningVisualization::drawYawPath(fast_planner::NonUniformBspline&, const std::vector<double>&, const double&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:375:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  375 |   for (int i = 0; i < yaw.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp: In member function ‘Eigen::Vector4d fast_planner::PlanningVisualization::getColor(double, double)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:392:19: warning: ‘lambda’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  392 |   double          lambda;
+      |                   ^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp: In function ‘void bsplineCallback(quadrotor_msgs::BsplineConstPtr)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:135:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  135 |   for (int i = 0; i < msg->knots.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:139:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<geometry_msgs::Point_<std::allocator<void> >, std::allocator<geometry_msgs::Point_<std::allocator<void> > > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  139 |   for (int i = 0; i < msg->pos_pts.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:151:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  151 |   for (int i = 0; i < msg->yaw_pts.size(); ++i) {
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp: In function ‘void cmdCallback(const ros::TimerEvent&)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:258:8: warning: variable ‘pos_err’ set but not used [-Wunused-but-set-variable]
+  258 |   auto pos_err = pos_f - pos;
+      |        ^~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp: In member function ‘bool fast_planner::NonUniformBspline::checkFeasibility(bool)’:
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:186:10: warning: unused variable ‘ratio’ [-Wunused-variable]
+  186 |   double ratio = max(max_vel / limit_vel_, sqrt(fabs(max_acc) / limit_acc_));
+      |          ^~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:253:22: warning: ‘*((void*)& acc +16)’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  253 |   cmd.acceleration.z = acc(2);
+      |   ~~~~~~~~~~~~~~~~~~~^~~~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:211:24: warning: ‘*((void*)& vel +16)’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  211 |   Eigen::Vector3d pos, vel, acc, pos_f;
+      |                        ^~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:212:15: warning: ‘yawdot’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  212 |   double yaw, yawdot;
+      |               ^~~~~~
+/home/lhxusang/catkin_ws/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:212:10: warning: ‘yaw’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  212 |   double yaw, yawdot;
+      |          ^~~

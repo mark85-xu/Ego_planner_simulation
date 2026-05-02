@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/se3_controller
+
+Name: se3_controller
+Description: Description of se3_controller
+Version: 0.0.0
+Cflags: -I/home/lhxusang/catkin_ws/devel/.private/se3_controller/include -I/home/lhxusang/catkin_ws/src/OpenDrone/controller/se3_controller/include
+Libs: -L${prefix}/lib -lse3_controller
+Requires: geometry_msgs nav_msgs mavros_msgs roscpp rospy std_msgs tf

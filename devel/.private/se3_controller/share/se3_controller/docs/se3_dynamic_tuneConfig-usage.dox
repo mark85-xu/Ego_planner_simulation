@@ -1,0 +1,42 @@
+\subsubsection usage Usage
+\verbatim
+<node name="se3_controller" pkg="se3_controller" type="se3_controller">
+  <param name="kp_px" type="double" value="1.5" />
+  <param name="kp_py" type="double" value="1.5" />
+  <param name="kp_pz" type="double" value="1.5" />
+  <param name="kp_vx" type="double" value="1.5" />
+  <param name="kp_vy" type="double" value="1.5" />
+  <param name="kp_vz" type="double" value="1.5" />
+  <param name="kp_ax" type="double" value="1.5" />
+  <param name="kp_ay" type="double" value="1.5" />
+  <param name="kp_az" type="double" value="1.5" />
+  <param name="kp_qx" type="double" value="5.5" />
+  <param name="kp_qy" type="double" value="5.5" />
+  <param name="kp_qz" type="double" value="0.1" />
+  <param name="kp_wx" type="double" value="1.5" />
+  <param name="kp_wy" type="double" value="1.5" />
+  <param name="kp_wz" type="double" value="0.1" />
+  <param name="kd_px" type="double" value="0.0" />
+  <param name="kd_py" type="double" value="0.0" />
+  <param name="kd_pz" type="double" value="0.0" />
+  <param name="kd_vx" type="double" value="0.0" />
+  <param name="kd_vy" type="double" value="0.0" />
+  <param name="kd_vz" type="double" value="0.0" />
+  <param name="kd_ax" type="double" value="0.0" />
+  <param name="kd_ay" type="double" value="0.0" />
+  <param name="kd_az" type="double" value="0.0" />
+  <param name="kd_qx" type="double" value="0.0" />
+  <param name="kd_qy" type="double" value="0.0" />
+  <param name="kd_qz" type="double" value="0.0" />
+  <param name="kd_wx" type="double" value="0.0" />
+  <param name="kd_wy" type="double" value="0.0" />
+  <param name="kd_wz" type="double" value="0.0" />
+  <param name="limit_err_p" type="double" value="1.0" />
+  <param name="limit_err_v" type="double" value="1.0" />
+  <param name="limit_err_a" type="double" value="1.0" />
+  <param name="limit_d_err_p" type="double" value="1.0" />
+  <param name="limit_d_err_v" type="double" value="1.0" />
+  <param name="limit_d_err_a" type="double" value="1.0" />
+</node>
+\endverbatim
+

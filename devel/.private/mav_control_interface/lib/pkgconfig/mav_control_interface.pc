@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/mav_control_interface
+
+Name: mav_control_interface
+Description: Description of mav_control_interface
+Version: 0.0.0
+Cflags: -I/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_control_interface/include
+Libs: -L${prefix}/lib -lmav_control_interface
+Requires: cmake_modules roscpp geometry_msgs mav_msgs mavros mavros_msgs nav_msgs std_msgs std_srvs tf tf_conversions visualization_msgs

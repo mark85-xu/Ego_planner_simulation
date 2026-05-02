@@ -1,0 +1,42 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/ldl.c
+solver.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/matrix_support.c
+solver.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.c
+solver.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+mex.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/mex.h
+stdio.h
+-
+math.h
+-
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/util.c
+solver.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+time.h
+-
+stdlib.h
+-
+math.h
+-
+
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/variables_definition.c
+solver.h
+/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/lib/solver.h
+

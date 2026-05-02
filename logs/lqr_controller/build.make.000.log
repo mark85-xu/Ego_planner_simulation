@@ -1,0 +1,10 @@
+[35m[1mScanning dependencies of target lqr_controller_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o[0m
+In file included from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/controller/lqr_controller/src/lqr_controller_node.cpp:2[m[K:
+[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/controller/lqr_controller/include/lqr_controller/lqr_controller.hpp:19:10:[m[K [01;31m[Kfatal error: [m[Klqr_controller/LqrControllerConfig.h: 没有那个文件或目录
+   19 | #include [01;31m[K"lqr_controller/LqrControllerConfig.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+make[2]: *** [CMakeFiles/lqr_controller_node.dir/build.make:63：CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:223：CMakeFiles/lqr_controller_node.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

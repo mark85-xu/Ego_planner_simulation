@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/livox_laser_simulation/share/gennodejs/ros/livox_laser_simulation/_index.js

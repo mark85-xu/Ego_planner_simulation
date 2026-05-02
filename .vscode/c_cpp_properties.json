@@ -1,0 +1,44 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/lhxusang/catkin_ws/devel/include/**",
+        "/home/lhxusang/ws_livox/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/controller_msgs/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/drone_detect/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/geometric_controller/include/**",
+        "/home/lhxusang/ws_livox/src/Mid360_imu_sim/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/lqr_controller/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/math_utils/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_control_interface/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_disturbance_observer/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_linear_mpc/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/mav_comm/mav_msgs/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_nonlinear_mpc/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/mav_comm/mav_planning_msgs/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/planner/mav_trajectory_generation/mav_trajectory_generation/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/planner/mav_trajectory_generation/mav_trajectory_generation_ros/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/planner/mav_trajectory_generation/mav_visualization/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/multi_map_server/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/opendrone/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/pid_controller/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/pose_utils/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/utils/quadrotor_msgs/include/**",
+        "/home/lhxusang/catkin_ws/src/OpenDrone/controller/se3_controller/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

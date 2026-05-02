@@ -1,0 +1,20 @@
+\subsubsection parameters ROS parameters
+
+Reads and maintains the following parameters on the ROS server
+
+- \b "~kp_px" : \b [double] kp_px min: 0.0, default: 1.5, max: 10.0
+- \b "~kp_py" : \b [double] kp_py min: 0.0, default: 1.5, max: 10.0
+- \b "~kp_pz" : \b [double] kp_pz min: 0.0, default: 3.0, max: 10.0
+- \b "~kp_vx" : \b [double] kp_vx min: 0.0, default: 1.6, max: 10.0
+- \b "~kp_vy" : \b [double] kp_vy min: 0.0, default: 1.6, max: 10.0
+- \b "~kp_vz" : \b [double] kp_vz min: 0.0, default: 2.8, max: 10.0
+- \b "~ki_vx" : \b [double] ki_vx min: 0.0, default: 0.0, max: 10.0
+- \b "~ki_vy" : \b [double] ki_vy min: 0.0, default: 0.0, max: 10.0
+- \b "~ki_vz" : \b [double] ki_vz min: 0.0, default: 0.3, max: 10.0
+- \b "~kd_vx" : \b [double] kd_vx min: 0.0, default: 0.0, max: 10.0
+- \b "~kd_vy" : \b [double] kd_vy min: 0.0, default: 0.0, max: 10.0
+- \b "~kd_vz" : \b [double] kd_vz min: 0.0, default: 0.0, max: 10.0
+- \b "~pos_error_max" : \b [double] pos_error_max min: 0.0, default: 0.6, max: 5.0
+- \b "~vel_error_max" : \b [double] vel_error_max min: 0.0, default: 0.6, max: 5.0
+- \b "~vel_integral_max" : \b [double] vel_integral_max min: 0.0, default: 0.6, max: 5.0
+

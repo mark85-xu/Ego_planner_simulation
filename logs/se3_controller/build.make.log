@@ -1,0 +1,10 @@
+[35m[1mScanning dependencies of target se3_controller_gencfg[0m
+[ 25%] [34m[1mGenerating dynamic reconfigure files from cfg/tune.cfg: /home/lhxusang/catkin_ws/devel/.private/se3_controller/include/se3_controller/tuneConfig.h /home/lhxusang/catkin_ws/devel/.private/se3_controller/lib/python3/dist-packages/se3_controller/cfg/tuneConfig.py[0m
+Generating reconfiguration files for se3_dynamic_tune in se3_controller
+Wrote header file in /home/lhxusang/catkin_ws/devel/.private/se3_controller/include/se3_controller/se3_dynamic_tuneConfig.h
+[ 25%] Built target se3_controller_gencfg
+[35m[1mScanning dependencies of target se3_controller_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/se3_controller_node.dir/src/se3_controller_node.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/se3_controller_node.dir/src/se3_ctrl.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/se3_controller/lib/se3_controller/se3_controller_node[0m
+[100%] Built target se3_controller_node

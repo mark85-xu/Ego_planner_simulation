@@ -1,0 +1,11 @@
+[35m[1mScanning dependencies of target lqr_controller_gencfg[0m
+[ 16%] [34m[1mGenerating dynamic reconfigure files from cfg/LqrController.cfg: /home/lhxusang/catkin_ws/devel/.private/lqr_controller/include/lqr_controller/LqrControllerConfig.h /home/lhxusang/catkin_ws/devel/.private/lqr_controller/lib/python3/dist-packages/lqr_controller/cfg/LqrControllerConfig.py[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_quaternion.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_euler.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller.cpp.o[0m
+Generating reconfiguration files for LqrController in lqr_controller
+Wrote header file in /home/lhxusang/catkin_ws/devel/.private/lqr_controller/include/lqr_controller/LqrControllerConfig.h
+[ 83%] Built target lqr_controller_gencfg
+[100%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/lqr_controller/lib/lqr_controller/lqr_controller_node[0m
+[100%] Built target lqr_controller_node

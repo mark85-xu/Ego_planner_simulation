@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/install
+
+Name: mav_trajectory_generation
+Description: Description of mav_trajectory_generation
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lmav_trajectory_generation
+Requires: cmake_modules mav_msgs

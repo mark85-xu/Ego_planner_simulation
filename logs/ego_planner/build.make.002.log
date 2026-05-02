@@ -1,0 +1,4 @@
+[ 10%] Built target obj_generator
+[ 75%] Built target ego_planner_node
+[ 85%] Built target bridge_node
+[100%] Built target traj_server

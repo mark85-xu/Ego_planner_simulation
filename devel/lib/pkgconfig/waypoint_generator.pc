@@ -1,0 +1,1 @@
+/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/lib/pkgconfig/waypoint_generator.pc

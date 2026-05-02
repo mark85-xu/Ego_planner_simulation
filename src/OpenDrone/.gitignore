@@ -1,0 +1,12 @@
+.vscode
+.catkin_tools
+__pycache__/
+build/
+devel/
+logs/
+*.bag
+log.txt
+*.patch
+analysis_out/
+temp.md
+*.info

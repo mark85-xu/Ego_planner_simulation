@@ -1,0 +1,8 @@
+prefix=/home/lhxusang/catkin_ws/devel/.private/mav_disturbance_observer
+
+Name: mav_disturbance_observer
+Description: Description of mav_disturbance_observer
+Version: 1.0.0
+Cflags: -I/home/lhxusang/catkin_ws/devel/.private/mav_disturbance_observer/include -I/home/lhxusang/catkin_ws/src/OpenDrone/controller/mpc_controller/mav_disturbance_observer/include
+Libs: -L${prefix}/lib -lKFDisturbanceObserverLibrary
+Requires: dynamic_reconfigure mav_msgs roscpp cmake_modules tf message_generation
