@@ -1,8 +1,0 @@
-prefix=/home/lhxusang/catkin_ws/install
-
-Name: opendrone
-Description: Description of opendrone
-Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 

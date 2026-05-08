@@ -1,8 +1,0 @@
-prefix=/home/lhxusang/catkin_ws/install
-
-Name: mav_visualization
-Description: Description of mav_visualization
-Version: 0.0.0
-Cflags: -I${prefix}/include
-Libs: -L${prefix}/lib -lmav_visualization
-Requires: cmake_modules eigen_conversions roscpp visualization_msgs

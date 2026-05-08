@@ -1,1 +1,0 @@
-set(ORDERED_PATHS "/home/lhxusang/catkin_ws/devel/.private/quadrotor_msgs/lib;/home/lhxusang/catkin_ws/devel/.private/pose_utils/lib;/opt/ros/noetic/lib")

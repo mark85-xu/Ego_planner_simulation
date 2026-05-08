@@ -1,8 +1,0 @@
-prefix=/home/lhxusang/catkin_ws/install
-
-Name: ego_planner_v2
-Description: Description of ego_planner_v2
-Version: 0.0.0
-Cflags: -I${prefix}/include
-Libs: -L${prefix}/lib -lego_planner_v2
-Requires: message_runtime

@@ -1,1 +1,0 @@
-set(ORDERED_PATHS "/home/lhxusang/catkin_ws/devel/.private/mav_control_interface/lib;/home/lhxusang/catkin_ws/devel/.private/mav_disturbance_observer/lib;/opt/ros/noetic/lib")
