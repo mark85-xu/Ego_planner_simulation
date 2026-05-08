@@ -1,7 +1,0 @@
-OpenDrone/planner/mav_trajectory_generation/mav_visualization
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake /home/lhxusang/catkin_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/share/mav_visualization/cmake/mav_visualizationConfig.cmake /home/lhxusang/catkin_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig.cmake
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/lib/libmav_visualization.so /home/lhxusang/catkin_ws/devel/lib/libmav_visualization.so
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/lib/pkgconfig/mav_visualization.pc /home/lhxusang/catkin_ws/devel/lib/pkgconfig/mav_visualization.pc
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/lib/mav_visualization/hexacopter_publisher /home/lhxusang/catkin_ws/devel/lib/mav_visualization/hexacopter_publisher
-/home/lhxusang/catkin_ws/devel/.private/mav_visualization/lib/mav_visualization/leica_publisher /home/lhxusang/catkin_ws/devel/lib/mav_visualization/leica_publisher

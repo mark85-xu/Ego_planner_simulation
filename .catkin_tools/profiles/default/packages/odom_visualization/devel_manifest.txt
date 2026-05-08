@@ -1,5 +1,0 @@
-OpenDrone/utils/odom_visualization
-/home/lhxusang/catkin_ws/devel/.private/odom_visualization/share/odom_visualization/cmake/odom_visualizationConfig-version.cmake /home/lhxusang/catkin_ws/devel/share/odom_visualization/cmake/odom_visualizationConfig-version.cmake
-/home/lhxusang/catkin_ws/devel/.private/odom_visualization/share/odom_visualization/cmake/odom_visualizationConfig.cmake /home/lhxusang/catkin_ws/devel/share/odom_visualization/cmake/odom_visualizationConfig.cmake
-/home/lhxusang/catkin_ws/devel/.private/odom_visualization/lib/pkgconfig/odom_visualization.pc /home/lhxusang/catkin_ws/devel/lib/pkgconfig/odom_visualization.pc
-/home/lhxusang/catkin_ws/devel/.private/odom_visualization/lib/odom_visualization/odom_visualization /home/lhxusang/catkin_ws/devel/lib/odom_visualization/odom_visualization
