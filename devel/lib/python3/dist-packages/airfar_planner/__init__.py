@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/airfar_planner/lib/python3/dist-packages/airfar_planner/__init__.py

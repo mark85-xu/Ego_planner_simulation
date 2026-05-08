@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/drone_detect/share/drone_detect/cmake/drone_detectConfig.cmake

@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/controller_msgs/share/controller_msgs/cmake/controller_msgsConfig.cmake

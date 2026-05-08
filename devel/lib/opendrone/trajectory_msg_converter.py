@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/opendrone/lib/opendrone/trajectory_msg_converter.py

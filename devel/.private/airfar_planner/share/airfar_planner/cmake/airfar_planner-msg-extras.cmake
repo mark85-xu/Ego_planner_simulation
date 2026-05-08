@@ -1,2 +1,0 @@
-set(airfar_planner_MESSAGE_FILES "/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/msg/NavNode.msg;/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/msg/NavGraph.msg;/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/msg/VisNode.msg;/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/msg/VisGraph.msg;/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/msg/RouteGoal.msg")
-set(airfar_planner_SERVICE_FILES "")

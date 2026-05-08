@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/lqr_controller/lib/python3/dist-packages/lqr_controller/cfg/LqrControllerConfig.py

@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/multi_map_server/lib/python3/dist-packages/multi_map_server/__init__.py

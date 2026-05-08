@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/airfar_planner/share/roseus/ros/airfar_planner/msg/NavNode.l

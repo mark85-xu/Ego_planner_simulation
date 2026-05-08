@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/controller_msgs/share/roseus/ros/controller_msgs/msg/FlatTarget.l

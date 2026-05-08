@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/mav_nonlinear_mpc/lib/python3/dist-packages/mav_nonlinear_mpc/cfg/__init__.py

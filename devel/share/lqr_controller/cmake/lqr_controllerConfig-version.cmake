@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/lqr_controller/share/lqr_controller/cmake/lqr_controllerConfig-version.cmake

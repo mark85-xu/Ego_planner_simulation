@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/livox_laser_simulation/share/roseus/ros/livox_laser_simulation/manifest.l

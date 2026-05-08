@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig-version.cmake

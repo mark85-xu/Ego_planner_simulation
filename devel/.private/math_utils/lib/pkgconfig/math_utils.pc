@@ -1,8 +1,0 @@
-prefix=/home/lhxusang/catkin_ws/devel/.private/math_utils
-
-Name: math_utils
-Description: Description of math_utils
-Version: 0.0.0
-Cflags: -I/home/lhxusang/catkin_ws/src/OpenDrone/utils/math_utils/include
-Libs: -L${prefix}/lib 
-Requires: 

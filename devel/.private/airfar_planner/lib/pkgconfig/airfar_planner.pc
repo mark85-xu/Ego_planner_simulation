@@ -1,8 +1,0 @@
-prefix=/home/lhxusang/catkin_ws/devel/.private/airfar_planner
-
-Name: airfar_planner
-Description: Description of airfar_planner
-Version: 0.0.1
-Cflags: -I/home/lhxusang/catkin_ws/devel/.private/airfar_planner/include -I/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/include
-Libs: -L${prefix}/lib -lairfar_planner
-Requires: roscpp std_msgs sensor_msgs pcl_ros message_runtime

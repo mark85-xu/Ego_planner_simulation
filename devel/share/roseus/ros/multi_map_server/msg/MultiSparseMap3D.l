@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/multi_map_server/share/roseus/ros/multi_map_server/msg/MultiSparseMap3D.l

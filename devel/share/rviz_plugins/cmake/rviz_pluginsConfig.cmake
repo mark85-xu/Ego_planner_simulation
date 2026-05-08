@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/rviz_plugins/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake

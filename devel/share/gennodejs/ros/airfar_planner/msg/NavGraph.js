@@ -1,1 +1,0 @@
-/home/lhxusang/catkin_ws/devel/.private/airfar_planner/share/gennodejs/ros/airfar_planner/msg/NavGraph.js
