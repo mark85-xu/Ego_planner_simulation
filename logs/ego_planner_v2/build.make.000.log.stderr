@@ -1,7 +1,0 @@
-In file included from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.cpp:1[m[K:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
- 1323 |                 double [01;35m[Kt[m[K = 0;
-      |                        [01;35m[K^[m[K

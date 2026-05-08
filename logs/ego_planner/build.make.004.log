@@ -1,7 +1,0 @@
-Scanning dependencies of target ego_planner_node
-[ 20%] Built target obj_generator
-[ 20%] Built target bridge_node
-[ 35%] Built target traj_server
-[ 40%] Building CXX object CMakeFiles/ego_planner_node.dir/src/plan_manage/ego_replan_fsm.cpp.o
-[ 45%] Linking CXX executable /home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/ego_planner_node
-[100%] Built target ego_planner_node
