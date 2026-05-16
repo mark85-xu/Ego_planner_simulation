@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_system_msgs/share/common-lisp/ros/mav_system_msgs/msg/_package.lisp

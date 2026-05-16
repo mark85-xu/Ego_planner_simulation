@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_msgs/share/gennodejs/ros/mav_msgs/_index.js

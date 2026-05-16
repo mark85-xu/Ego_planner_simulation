@@ -1,6 +1,56 @@
-[ 10%] Built target bridge_node
-[ 15%] Building CXX object CMakeFiles/traj_server.dir/src/plan_manage/traj_server.cpp.o
-[ 25%] Built target obj_generator
-[ 90%] Built target ego_planner_node
-[ 95%] Linking CXX executable /home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/traj_server
-[100%] Built target traj_server
+[  5%] [32mBuilding CXX object CMakeFiles/obj_generator.dir/src/plan_env/obj_generator.cpp.o[0m
+[ 10%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/obj_generator[0m
+[ 10%] Built target obj_generator
+[ 15%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_manage/ego_planner_node.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_manage/ego_replan_fsm.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_manage/planner_manager.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/bspline_opt/uniform_bspline.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  334 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  360 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[ 35%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/bspline_opt/bspline_optimizer.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/bspline_opt/gradient_descent_optimizer.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/path_searching/dyn_a_star.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_env/grid_map.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/grid_map.cpp:[m[K In member function ‘[01m[Kvoid GridMap::raycastProcess()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/grid_map.cpp:379:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktimes_save[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  379 |   int [01;35m[Ktimes_save[m[K = md_.proj_points_cnt;
+      |       [01;35m[K^~~~~~~~~~[m[K
+[ 55%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_env/raycast.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/plan_env/obj_predictor.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/obj_predictor.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::ObjHistory::poseCallback(const PoseStampedConstPtr&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/plan_env/obj_predictor.cpp:56:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::__cxx11::list<Eigen::Matrix<double, 4, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   56 |   if ([01;35m[Khistory_.size() > queue_size_[m[K) history_.pop_front();
+      |       [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[ 65%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/traj_utils/planning_visualization.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlanningVisualization::displayMultiInitPathList(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/traj_utils/planning_visualization.cpp:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  186 |     for ( int id=0; [01;35m[Kid<init_trajs.size()[m[K; id++ )
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[ 70%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/traj_utils/polynomial_traj.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/ego_planner_node[0m
+[ 75%] Built target ego_planner_node
+[ 80%] [32mBuilding CXX object CMakeFiles/traj_server.dir/src/plan_manage/traj_server.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/traj_server.dir/src/bspline_opt/uniform_bspline.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  334 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:334:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  360 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_swarm/src/bspline_opt/uniform_bspline.cpp:360:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[ 90%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/traj_server[0m
+[ 90%] Built target traj_server
+[ 95%] [32mBuilding CXX object CMakeFiles/bridge_node.dir/src/rosmsg_tcp_bridge/bridge_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/bridge_node[0m
+[100%] Built target bridge_node

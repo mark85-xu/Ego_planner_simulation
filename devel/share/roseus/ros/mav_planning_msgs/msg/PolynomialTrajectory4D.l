@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_planning_msgs/share/roseus/ros/mav_planning_msgs/msg/PolynomialTrajectory4D.l

@@ -1,14 +1,60 @@
-[ 13%] Built target traj2odom_node
-[ 26%] Built target bridge_node_udp
-[ 40%] Built target traj_server_v2
-[ 46%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_env/grid_map.cpp.o[0m
-[ 53%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/traj_opt/poly_traj_optimizer.cpp.o[0m
-In file included from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.cpp:1[m[K:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[  6%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_manage/ego_planner_node.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/ego_replan_fsm.h:15[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/ego_planner_node.cpp:38[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
  1323 |                 double [01;35m[Kt[m[K = 0;
       |                        [01;35m[K^[m[K
-[32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/ego_planner_v2/ego_planner_node_v2[0m
-Built target ego_planner_node_v2
+[ 13%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_manage/ego_replan_fsm.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/ego_replan_fsm.h:15[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/ego_replan_fsm.cpp:1[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1323 |                 double [01;35m[Kt[m[K = 0;
+      |                        [01;35m[K^[m[K
+[ 20%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_manage/planner_manager.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/planner_manager.h:6[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/planner_manager.cpp:2[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1323 |                 double [01;35m[Kt[m[K = 0;
+      |                        [01;35m[K^[m[K
+[ 26%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/path_searching/dyn_a_star.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_env/grid_map.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/plan_env/raycast.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/traj_opt/poly_traj_optimizer.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_utils/plan_container.hpp:8[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.h:9[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_optimizer.cpp:1[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1323 |                 double [01;35m[Kt[m[K = 0;
+      |                        [01;35m[K^[m[K
+[ 53%] [32mBuilding CXX object CMakeFiles/ego_planner_node_v2.dir/src/traj_utils/planning_visualization.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner_v2/lib/ego_planner_v2/ego_planner_node_v2[0m
+[ 60%] Built target ego_planner_node_v2
+[ 66%] [32mBuilding CXX object CMakeFiles/traj_server_v2.dir/src/plan_manage/traj_server.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/plan_manage/traj_server.cpp:7[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1323 |                 double [01;35m[Kt[m[K = 0;
+      |                        [01;35m[K^[m[K
+[ 73%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner_v2/lib/ego_planner_v2/traj_server_v2[0m
+[ 73%] Built target traj_server_v2
+[ 80%] [32mBuilding CXX object CMakeFiles/bridge_node_udp.dir/src/swarm_bridge/bridge_node_udp.cpp.o[0m
+[ 86%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner_v2/lib/ego_planner_v2/bridge_node_udp[0m
+[ 86%] Built target bridge_node_udp
+[ 93%] [32mBuilding CXX object CMakeFiles/traj2odom_node.dir/src/swarm_bridge/traj2odom_node.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/swarm_bridge/traj2odom_node.cpp:8[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:[m[K In member function ‘[01m[KEigen::MatrixXd poly_traj::MinJerkOpt::getInitConstraintPoints(int) const[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/ego_planner_v2/src/traj_opt/poly_traj_utils.hpp:1323:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kt[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1323 |                 double [01;35m[Kt[m[K = 0;
+      |                        [01;35m[K^[m[K
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/ego_planner_v2/lib/ego_planner_v2/traj2odom_node[0m
+[100%] Built target traj2odom_node

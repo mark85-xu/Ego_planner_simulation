@@ -1,0 +1,19 @@
+digraph G {
+"map" -> "map_ned"[label="Broadcaster: /mavros\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 157.408 sec old)\nBuffer length: 0.000 sec\n"];
+"world" -> "map"[label="Broadcaster: /world_map_linker\nAverage rate: 10.625 Hz\nMost recent transform: 157.472 ( -0.064 sec old)\nBuffer length: 1.600 sec\n"];
+"odom" -> "odom_ned"[label="Broadcaster: /mavros\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 157.408 sec old)\nBuffer length: 0.000 sec\n"];
+"base_link" -> "base_link_frd"[label="Broadcaster: /mavros\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 157.408 sec old)\nBuffer length: 0.000 sec\n"];
+"base_link" -> "livox_link"[label="Broadcaster: /tf_lidar\nAverage rate: 19.832 Hz\nMost recent transform: 157.430 ( -0.022 sec old)\nBuffer length: 1.664 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 157.408"[ shape=plaintext ] ;
+ }->"odom";
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 157.408"[ shape=plaintext ] ;
+ }->"base_link";
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 157.408"[ shape=plaintext ] ;
+ }->"world";
+}

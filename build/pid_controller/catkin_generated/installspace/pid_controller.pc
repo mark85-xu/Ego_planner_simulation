@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/install
+
+Name: pid_controller
+Description: Description of pid_controller
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lpid_controller
+Requires: geometry_msgs mavros_msgs nav_msgs roscpp rospy std_msgs

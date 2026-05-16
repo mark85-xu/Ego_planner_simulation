@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/quadrotor_msgs/lib/python3/dist-packages/quadrotor_msgs/msg/_GoalSet.py

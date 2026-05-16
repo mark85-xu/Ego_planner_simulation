@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/install
+
+Name: airfar_planner
+Description: Description of airfar_planner
+Version: 0.0.1
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lairfar_planner
+Requires: roscpp std_msgs sensor_msgs pcl_ros message_runtime

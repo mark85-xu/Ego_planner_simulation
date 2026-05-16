@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/fairyone/Ego_planner_simulation/devel/.private/mav_control_interface/setup.sh

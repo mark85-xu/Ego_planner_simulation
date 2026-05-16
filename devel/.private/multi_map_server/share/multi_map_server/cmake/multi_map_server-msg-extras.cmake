@@ -1,0 +1,2 @@
+set(multi_map_server_MESSAGE_FILES "/home/fairyone/Ego_planner_simulation/src/OpenDrone/utils/multi_map_server/msg/MultiOccupancyGrid.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/utils/multi_map_server/msg/MultiSparseMap3D.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/utils/multi_map_server/msg/SparseMap3D.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/utils/multi_map_server/msg/VerticalOccupancyGridList.msg")
+set(multi_map_server_SERVICE_FILES "")

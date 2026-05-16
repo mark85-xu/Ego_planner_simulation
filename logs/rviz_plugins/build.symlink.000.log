@@ -1,4 +1,4 @@
-Symlinking /home/lhxusang/catkin_ws/devel/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/lib/librviz_plugins.so
-Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/rviz_plugins.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/librviz_plugins.so
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/rviz_plugins.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/trajectory_msg_converter.py

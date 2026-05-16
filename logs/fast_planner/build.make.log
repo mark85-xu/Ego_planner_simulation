@@ -1,3 +1,373 @@
+[  4%] [32mBuilding CXX object CMakeFiles/obj_generator.dir/src/plan_env/obj_generator.cpp.o[0m
+[  9%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/fast_planner/lib/fast_planner/obj_generator[0m
 [  9%] Built target obj_generator
-[ 85%] Built target fast_planner_node
+[ 14%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_manage/fast_planner_node.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_manage/kino_replan_fsm.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::KinoReplanFSM::execFSMCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:133:10:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KREPLAN_NEW[m[K’ not handled in switch [[01;35m[K-Wswitch[m[K]
+  133 |   switch [01;35m[K([m[Kexec_state_) {
+      |          [01;35m[K^[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::KinoReplanFSM::checkCollisionCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/kino_replan_fsm.cpp:242:23:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_goal[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  242 |       bool            [01;35m[Knew_goal[m[K = false;
+      |                       [01;35m[K^~~~~~~~[m[K
+[ 23%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_manage/topo_replan_fsm.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::TopoReplanFSM::execFSMCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:218:25:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kstart_pos[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  218 |         Eigen::Vector3d [01;35m[Kstart_pos[m[K = info->start_pos_;
+      |                         [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::TopoReplanFSM::checkCollisionCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:298:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_goal[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  298 |       bool         [01;35m[Knew_goal[m[K = false;
+      |                    [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:[m[K In member function ‘[01m[Kbool fast_planner::TopoReplanFSM::callSearchAndOptimization()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/topo_replan_fsm.cpp:371:50:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  371 | bool TopoReplanFSM::callSearchAndOptimization() {[01;35m[K}[m[K
+      |                                                  [01;35m[K^[m[K
+[ 28%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_manage/planner_manager.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::initPlanModules(ros::NodeHandle&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:49:83:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kuse_active_perception[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   49 |   bool use_geometric_path, use_kinodynamic_path, use_topo_path, use_optimization, [01;35m[Kuse_active_perception[m[K;
+      |                                                                                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kbool fast_planner::FastPlannerManager::kinodynamicReplan(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:146:19:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kinit_pos[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  146 |   Eigen::Vector3d [01;35m[Kinit_pos[m[K = start_pt;
+      |                   [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:147:19:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kinit_vel[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  147 |   Eigen::Vector3d [01;35m[Kinit_vel[m[K = start_vel;
+      |                   [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:148:19:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kinit_acc[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  148 |   Eigen::Vector3d [01;35m[Kinit_acc[m[K = start_acc;
+      |                   [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kbool fast_planner::FastPlannerManager::planGlobalTraj(const Vector3d&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:266:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  266 |   for (int i = 0; [01;35m[Ki < points.size() - 1[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kbool fast_planner::FastPlannerManager::topoReplan(bool)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:377:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  377 |       for (int i = 0; [01;35m[Ki < select_paths.size()[m[K; ++i) {
+      |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:383:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  383 |       for (int i = 0; [01;35m[Ki < select_paths.size()[m[K; ++i) optimize_threads[i].join();
+      |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::refineTraj(fast_planner::NonUniformBspline&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:411:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_iter[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  411 |   const int [01;35m[Kmax_iter[m[K = 1;
+      |             [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::reparamBspline(fast_planner::NonUniformBspline&, double, Eigen::MatrixXd&, double&, double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:439:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kprev_num[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  439 |   int    [01;35m[Kprev_num[m[K    = bspline.getControlPoint().rows();
+      |          [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::optimizeTopoBspline(double, double, std::vector<Eigen::Matrix<double, 3, 1> >, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:484:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  484 |   if ([01;35m[Kguide_pt.size() != int(ctrl_pts.rows()) - 6[m[K) ROS_WARN("what guide");
+      |       [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::planYaw(const Vector3d&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:671:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  671 |   for (int i = 0; [01;35m[Ki < waypts.size()[m[K; ++i) path_yaw.push_back(waypts[i][0]);
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::FastPlannerManager::findCollisionRange(std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&, std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/planner_manager.cpp:587:19:[m[K [01;35m[Kwarning: [m[K‘[01m[Kt_e[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  587 |   sn = ceil([01;35m[K(t_mp - t_e)[m[K / dt);
+      |             [01;35m[K~~~~~~^~~~~~[m[K
+[ 33%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_env/sdf_map.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_env/obj_predictor.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_env/obj_predictor.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::ObjHistory::poseCallback(const PoseStampedConstPtr&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_env/obj_predictor.cpp:53:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::__cxx11::list<Eigen::Matrix<double, 4, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   53 |   if ([01;35m[Khistory_.size() > queue_size_[m[K) history_.pop_front();
+      |       [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[ 42%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_env/edt_environment.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_env/edt_environment.cpp:[m[K In member function ‘[01m[Kdouble fast_planner::EDTEnvironment::minDistToAllBox(const Vector3d&, const double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_env/edt_environment.cpp:66:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::PolynomialPrediction>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+   66 |   for (int i = 0; [01;35m[Ki < obj_prediction_->size()[m[K; i++) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 47%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/plan_env/raycast.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/bspline/non_uniform_bspline.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:[m[K In member function ‘[01m[Kbool fast_planner::NonUniformBspline::checkFeasibility(bool)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:186:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kratio[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  186 |   double [01;35m[Kratio[m[K = max(max_vel / limit_vel_, sqrt(fabs(max_acc) / limit_acc_));
+      |          [01;35m[K^~~~~[m[K
+[ 57%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/bspline_opt/bspline_optimizer.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::BsplineOptimizer::optimize()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:181:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kresult[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  181 |     nlopt::result [01;35m[Kresult[m[K = opt.optimize(q, final_cost);
+      |                   [01;35m[K^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::BsplineOptimizer::calcSmoothnessCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:207:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  207 |   for (int i = 0; [01;35m[Ki < q.size() - order_[m[K; i++) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::BsplineOptimizer::calcFeasibilityCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:258:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  258 |   for (int i = 0; [01;35m[Ki < q.size() - 1[m[K; i++) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:274:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  274 |   for (int i = 0; [01;35m[Ki < q.size() - 2[m[K; i++) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::BsplineOptimizer::calcWaypointsCost(const std::vector<Eigen::Matrix<double, 3, 1> >&, double&, std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline_opt/bspline_optimizer.cpp:320:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  320 |   for (int i = 0; [01;35m[Ki < waypoints_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[ 61%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/path_searching/kinodynamic_astar.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:[m[K In member function ‘[01m[Kint fast_planner::KinodynamicAstar::search(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d, bool, bool, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:171:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  171 |     for (int i = 0; [01;35m[Ki < inputs.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:172:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  172 |       for (int j = 0; [01;35m[Kj < durations.size()[m[K; ++j)
+      |                       [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:239:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::PathNode*>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  239 |         for (int j = 0; [01;35m[Kj < tmp_expand_nodes.size()[m[K; ++j)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:77:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kneighbor[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   77 |   PathNodePtr [01;35m[Kneighbor[m[K = NULL;
+      |               [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.cpp:25[m[K:
+/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h: In instantiation of ‘[01m[Kstd::size_t fast_planner::matrix_hash<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 3, 1>; std::size_t = long unsigned int][m[K’:
+[01m[K/usr/include/c++/9/bits/hashtable_policy.h:1384:16:[m[K   required from ‘[01m[Kstd::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int][m[K’
+[01m[K/usr/include/c++/9/bits/hashtable.h:1452:19:[m[K   required from ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 3, 1> >; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 3, 1>][m[K’
+[01m[K/usr/include/c++/9/bits/unordered_map.h:922:29:[m[K   required from ‘[01m[Kstd::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Tp = fast_planner::PathNode*; _Hash = fast_planner::matrix_hash<Eigen::Matrix<int, 3, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 3, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::PathNode*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 3, 1>][m[K’
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:89:34:[m[K   required from here
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:60:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[KEigen::EigenBase<Eigen::Matrix<int, 3, 1> >::Index[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+   60 |     for (size_t i = 0; i < matrix.size(); ++i) {
+/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h: In instantiation of ‘[01m[Kstd::size_t fast_planner::matrix_hash<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 4, 1>; std::size_t = long unsigned int][m[K’:
+[01m[K/usr/include/c++/9/bits/hashtable_policy.h:1384:16:[m[K   required from ‘[01m[Kstd::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int][m[K’
+[01m[K/usr/include/c++/9/bits/hashtable.h:1452:19:[m[K   required from ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 4, 1> >; _H1 = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 4, 1>][m[K’
+[01m[K/usr/include/c++/9/bits/unordered_map.h:922:29:[m[K   required from ‘[01m[Kstd::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Tp = fast_planner::PathNode*; _Hash = fast_planner::matrix_hash<Eigen::Matrix<int, 4, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 4, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::PathNode*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 4, 1>][m[K’
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:94:72:[m[K   required from here
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/kinodynamic_astar.h:60:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[KEigen::EigenBase<Eigen::Matrix<int, 4, 1> >::Index[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[ 66%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/path_searching/astar.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:[m[K In member function ‘[01m[Kint fast_planner::Astar::search(Eigen::Vector3d, Eigen::Vector3d, bool, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:153:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktime_to_goal[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  153 |           double [01;35m[Ktime_to_goal[m[K, tmp_g_score, tmp_f_score;
+      |                  [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:49:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktime_to_goal[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   49 |   double [01;35m[Ktime_to_goal[m[K;
+      |          [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:67:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kneighbor[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   67 |   NodePtr [01;35m[Kneighbor[m[K = NULL;
+      |           [01;35m[K^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:[m[K In member function ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> > fast_planner::Astar::getPath()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:230:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::Node*>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  230 |   for (int i = 0; [01;35m[Ki < path_nodes_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:[m[K In member function ‘[01m[Kint fast_planner::Astar::timeToIndex(double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:328:7:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kidx[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  328 |   int [01;35m[Kidx[m[K = floor((time - time_origin_) * inv_time_resolution_);
+      |       [01;35m[K^~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:329:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  329 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:26[m[K:
+/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h: In instantiation of ‘[01m[Kstd::size_t fast_planner::matrix_hash0<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 3, 1>; std::size_t = long unsigned int][m[K’:
+[01m[K/usr/include/c++/9/bits/hashtable_policy.h:1384:16:[m[K   required from ‘[01m[Kstd::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int][m[K’
+[01m[K/usr/include/c++/9/bits/hashtable.h:1452:19:[m[K   required from ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Value = std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 3, 1> >; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 3, 1>][m[K’
+[01m[K/usr/include/c++/9/bits/unordered_map.h:922:29:[m[K   required from ‘[01m[Kstd::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 3, 1>; _Tp = fast_planner::Node*; _Hash = fast_planner::matrix_hash0<Eigen::Matrix<int, 3, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 3, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 3, 1>, fast_planner::Node*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 3, 1>][m[K’
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:108:34:[m[K   required from here
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:81:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[KEigen::EigenBase<Eigen::Matrix<int, 3, 1> >::Index[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+   81 |     for (size_t i = 0; i < matrix.size(); ++i) {
+/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h: In instantiation of ‘[01m[Kstd::size_t fast_planner::matrix_hash0<T>::operator()(const T&) const [with T = Eigen::Matrix<int, 4, 1>; std::size_t = long unsigned int][m[K’:
+[01m[K/usr/include/c++/9/bits/hashtable_policy.h:1384:16:[m[K   required from ‘[01m[Kstd::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::_M_hash_code(const _Key&) const [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>; _ExtractKey = std::__detail::_Select1st; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; std::__detail::_Hash_code_base<_Key, _Value, _ExtractKey, _H1, _H2, std::__detail::_Default_ranged_hash, true>::__hash_code = long unsigned int][m[K’
+[01m[K/usr/include/c++/9/bits/hashtable.h:1452:19:[m[K   required from ‘[01m[Kstd::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Value = std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*> >; _ExtractKey = std::__detail::_Select1st; _Equal = std::equal_to<Eigen::Matrix<int, 4, 1> >; _H1 = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _H2 = std::__detail::_Mod_range_hashing; _Hash = std::__detail::_Default_ranged_hash; _RehashPolicy = std::__detail::_Prime_rehash_policy; _Traits = std::__detail::_Hashtable_traits<true, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>, false, true>; std::_Hashtable<_Key, _Value, _Alloc, _ExtractKey, _Equal, _H1, _H2, _Hash, _RehashPolicy, _Traits>::key_type = Eigen::Matrix<int, 4, 1>][m[K’
+[01m[K/usr/include/c++/9/bits/unordered_map.h:922:29:[m[K   required from ‘[01m[Kstd::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::find(const key_type&) [with _Key = Eigen::Matrix<int, 4, 1>; _Tp = fast_planner::Node*; _Hash = fast_planner::matrix_hash0<Eigen::Matrix<int, 4, 1> >; _Pred = std::equal_to<Eigen::Matrix<int, 4, 1> >; _Alloc = std::allocator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*> >; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::iterator = std::__detail::_Node_iterator<std::pair<const Eigen::Matrix<int, 4, 1>, fast_planner::Node*>, false, true>; std::unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>::key_type = Eigen::Matrix<int, 4, 1>][m[K’
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:112:80:[m[K   required from here
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.h:81:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[KEigen::EigenBase<Eigen::Matrix<int, 4, 1> >::Index[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:[m[K In member function ‘[01m[Kdouble fast_planner::Astar::getDiagHeu(Eigen::Vector3d, Eigen::Vector3d)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/astar.cpp:256:25:[m[K [01;35m[Kwarning: [m[K‘[01m[Kh[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  256 |   return tie_breaker_ * [01;35m[Kh[m[K;
+      |                         [01;35m[K^[m[K
+[ 71%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/path_searching/topo_prm.cpp.o[0m
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:26[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.h:[m[K In constructor ‘[01m[Kfast_planner::TopoIterator::TopoIterator(std::vector<int>)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.h:60:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+   60 |     for (int i = 0; [01;35m[Ki < path_nums_.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kbool fast_planner::TopologyPRM::needConnection(fast_planner::GraphNode::Ptr, fast_planner::GraphNode::Ptr, Eigen::Vector3d)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:237:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  237 |   for (int i = 0; [01;35m[Ki < g1->neighbors_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:238:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  238 |     for (int j = 0; [01;35m[Kj < g2->neighbors_.size()[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:236:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Khas_connect[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  236 |   bool [01;35m[Khas_connect[m[K = false;
+      |        [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::pruneEquivalent(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:326:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  326 |   for (int i = 1; [01;35m[Ki < paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:330:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  330 |     for (int j = 0; [01;35m[Kj < exist_paths_id.size()[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:346:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  346 |   for (int i = 0; [01;35m[Ki < exist_paths_id.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::selectShortPaths(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:381:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  381 |   for (int i = 0; [01;35m[Ki < short_paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:385:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  385 |   for (int i = 0; [01;35m[Ki < short_paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kint fast_planner::TopologyPRM::shortestPath(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:423:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  423 |   for (int i = 0; [01;35m[Ki < paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kdouble fast_planner::TopologyPRM::pathLength(const std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:436:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  436 |   for (int i = 0; [01;35m[Ki < path.size() - 1[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> > fast_planner::TopologyPRM::discretizePath(const std::vector<Eigen::Matrix<double, 3, 1> >&, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:446:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  446 |   for (int i = 0; [01;35m[Ki < path.size() - 1[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:462:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  462 |     for (int j = 0; [01;35m[Kj < len_list.size() - 1[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::TopologyPRM::shortcutPath(std::vector<Eigen::Matrix<double, 3, 1> >, int, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:501:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  501 |     for (int i = 1; [01;35m[Ki < dis_path.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::TopologyPRM::shortcutPaths()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:535:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  535 |     for (int i = 0; [01;35m[Ki < raw_paths_.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:538:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  538 |     for (int i = 0; [01;35m[Ki < raw_paths_.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:542:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  542 |     for (int i = 0; [01;35m[Ki < raw_paths_.size()[m[K; ++i) shortcutPath(raw_paths_[i], i);
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> > fast_planner::TopologyPRM::discretizePath(std::vector<Eigen::Matrix<double, 3, 1> >)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:569:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  569 |   for (int i = 0; [01;35m[Ki < path.size() - 1[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:575:11:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  575 |     if ([01;35m[Ki != path.size() - 2[m[K) dis_path.pop_back();
+      |         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::discretizePaths(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:584:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  584 |   for (int i = 0; [01;35m[Ki < path.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[KEigen::Vector3d fast_planner::TopologyPRM::getOrthoPoint(const std::vector<Eigen::Matrix<double, 3, 1> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:604:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  604 |   for (int i = 1; [01;35m[Ki < path.size() - 1[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > fast_planner::TopologyPRM::searchPaths()[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:629:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  629 |   for (int i = 0; [01;35m[Ki < raw_paths_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:639:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  639 |     for (int j = 0; [01;35m[Kj < path_list[i].size()[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:641:35:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  641 |       if ([01;35m[Kfilter_raw_paths.size() >= max_raw_path2_[m[K) {
+      |           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::TopologyPRM::depthFirstSearch(std::vector<std::shared_ptr<fast_planner::GraphNode> >&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:658:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  658 |   for (int i = 0; [01;35m[Ki < cur->neighbors_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:663:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  663 |       for (int j = 0; [01;35m[Kj < vis.size()[m[K; ++j) {
+      |                       [01;35m[K~~^~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:669:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  669 |       if ([01;35m[Kraw_paths_.size() >= max_raw_path_[m[K) return;
+      |           [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:675:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  675 |   for (int i = 0; [01;35m[Ki < cur->neighbors_.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:681:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  681 |     for (int j = 0; [01;35m[Kj < vis.size()[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:692:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  692 |     if ([01;35m[Kraw_paths_.size() >= max_raw_path_[m[K) return;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:[m[K In member function ‘[01m[Kbool fast_planner::TopologyPRM::triangleVisib(Eigen::Vector3d, Eigen::Vector3d, Eigen::Vector3d)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/path_searching/topo_prm.cpp:715:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  715 |   for (int i = 0; [01;35m[Ki < pts.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~[m[K
+[ 76%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/poly_traj/polynomial_traj.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:[m[K In function ‘[01m[KPolynomialTraj fastLine4deg(Eigen::Vector3d, Eigen::Vector3d, double, double, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:201:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klen[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  201 |   double [01;35m[Klen[m[K = disp.norm();
+      |          [01;35m[K^~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:202:19:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kdir[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  202 |   Eigen::Vector3d [01;35m[Kdir[m[K = disp.normalized();
+      |                   [01;35m[K^~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/poly_traj/polynomial_traj.cpp:205:7:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmax_id[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  205 |   int [01;35m[Kmax_id[m[K = -1;
+      |       [01;35m[K^~~~~~[m[K
+[ 80%] [32mBuilding CXX object CMakeFiles/fast_planner_node.dir/src/traj_utils/planning_visualization.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/fast_planner_traj_server.dir/src/plan_manage/traj_server.cpp.o[0m
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawBsplinesPhase1(std::vector<fast_planner::NonUniformBspline>&, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:181:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::NonUniformBspline>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  181 |   for (int i = 0; [01;35m[Ki < bsplines.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawBsplinesPhase2(std::vector<fast_planner::NonUniformBspline>&, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:196:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::NonUniformBspline>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  196 |   for (int i = 0; [01;35m[Ki < bsplines.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawTopoGraph(std::__cxx11::list<std::shared_ptr<fast_planner::GraphNode> >&, double, double, const Vector4d&, const Vector4d&, const Vector4d&, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:257:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::shared_ptr<fast_planner::GraphNode> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  257 |     for (int k = 0; [01;35m[Kk < (*iter)->neighbors_.size()[m[K; ++k) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawTopoPathsPhase2(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:279:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  279 |   for (int i = 0; [01;35m[Ki < paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:282:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  282 |     for (int j = 0; [01;35m[Kj < paths[i].size() - 1[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawTopoPathsPhase1(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >&, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:303:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  303 |   for (int i = 0; [01;35m[Ki < paths.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:306:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  306 |     for (int j = 0; [01;35m[Kj < paths[i].size() - 1[m[K; ++j) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawPrediction(fast_planner::ObjPrediction, double, const Vector4d&, int)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:341:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<fast_planner::PolynomialPrediction>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  341 |   for (int i = 0; [01;35m[Ki < pred->size()[m[K; i++) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid fast_planner::PlanningVisualization::drawYawPath(fast_planner::NonUniformBspline&, const std::vector<double>&, const double&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:375:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  375 |   for (int i = 0; [01;35m[Ki < yaw.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:[m[K In function ‘[01m[Kvoid bsplineCallback(quadrotor_msgs::BsplineConstPtr)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:135:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  135 |   for (int i = 0; [01;35m[Ki < msg->knots.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:139:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<geometry_msgs::Point_<std::allocator<void> >, std::allocator<geometry_msgs::Point_<std::allocator<void> > > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  139 |   for (int i = 0; [01;35m[Ki < msg->pos_pts.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:151:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  151 |   for (int i = 0; [01;35m[Ki < msg->yaw_pts.size()[m[K; ++i) {
+      |                   [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:[m[K In function ‘[01m[Kvoid cmdCallback(const ros::TimerEvent&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:258:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kpos_err[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  258 |   auto [01;35m[Kpos_err[m[K = pos_f - pos;
+      |        [01;35m[K^~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:[m[K In member function ‘[01m[KEigen::Vector4d fast_planner::PlanningVisualization::getColor(double, double)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/traj_utils/planning_visualization.cpp:392:19:[m[K [01;35m[Kwarning: [m[K‘[01m[Klambda[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  392 |   double          [01;35m[Klambda[m[K;
+      |                   [01;35m[K^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:253:22:[m[K [01;35m[Kwarning: [m[K‘[01m[K*((void*)& acc +16)[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  253 |   [01;35m[Kcmd.acceleration.z = acc(2)[m[K;
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:211:24:[m[K [01;35m[Kwarning: [m[K‘[01m[K*((void*)& vel +16)[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  211 |   Eigen::Vector3d pos, [01;35m[Kvel[m[K, acc, pos_f;
+      |                        [01;35m[K^~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:212:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kyawdot[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  212 |   double yaw, [01;35m[Kyawdot[m[K;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/plan_manage/traj_server.cpp:212:10:[m[K [01;35m[Kwarning: [m[K‘[01m[Kyaw[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  212 |   double [01;35m[Kyaw[m[K, yawdot;
+      |          [01;35m[K^~~[m[K
+[ 90%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/fast_planner/lib/fast_planner/fast_planner_node[0m
+[ 95%] [32mBuilding CXX object CMakeFiles/fast_planner_traj_server.dir/src/bspline/non_uniform_bspline.cpp.o[0m
+[ 95%] Built target fast_planner_node
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:[m[K In member function ‘[01m[Kbool fast_planner::NonUniformBspline::checkFeasibility(bool)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/fast_planner/src/bspline/non_uniform_bspline.cpp:186:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kratio[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  186 |   double [01;35m[Kratio[m[K = max(max_vel / limit_vel_, sqrt(fabs(max_acc) / limit_acc_));
+      |          [01;35m[K^~~~~[m[K
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/fast_planner/lib/fast_planner/fast_planner_traj_server[0m
 [100%] Built target fast_planner_traj_server

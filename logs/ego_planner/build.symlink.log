@@ -1,7 +1,7 @@
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig.cmake, /home/lhxusang/catkin_ws/devel/share/ego_planner/cmake/ego_plannerConfig.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig-version.cmake, /home/lhxusang/catkin_ws/devel/share/ego_planner/cmake/ego_plannerConfig-version.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/pkgconfig/ego_planner.pc, /home/lhxusang/catkin_ws/devel/lib/pkgconfig/ego_planner.pc)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/ego_planner_node, /home/lhxusang/catkin_ws/devel/lib/ego_planner/ego_planner_node)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/obj_generator, /home/lhxusang/catkin_ws/devel/lib/ego_planner/obj_generator)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/traj_server, /home/lhxusang/catkin_ws/devel/lib/ego_planner/traj_server)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/bridge_node, /home/lhxusang/catkin_ws/devel/lib/ego_planner/bridge_node)
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/ego_planner.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/obj_generator
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/traj_server
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/bridge_node
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/ego_planner_node
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/ego_planner/cmake/ego_plannerConfig-version.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/ego_planner/cmake/ego_plannerConfig.cmake

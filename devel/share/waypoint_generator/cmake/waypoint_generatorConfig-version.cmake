@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig-version.cmake

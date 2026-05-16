@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/geometric_controller/lib/python3/dist-packages/geometric_controller/cfg/GeometricControllerConfig.py

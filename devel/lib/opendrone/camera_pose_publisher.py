@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/camera_pose_publisher.py

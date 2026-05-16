@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/devel/.private/mav_trajectory_generation
+
+Name: mav_trajectory_generation
+Description: Description of mav_trajectory_generation
+Version: 0.0.0
+Cflags: -I/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/mav_trajectory_generation/mav_trajectory_generation/include
+Libs: -L${prefix}/lib -lmav_trajectory_generation
+Requires: cmake_modules mav_msgs

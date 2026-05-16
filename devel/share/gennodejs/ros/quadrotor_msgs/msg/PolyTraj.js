@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/quadrotor_msgs/share/gennodejs/ros/quadrotor_msgs/msg/PolyTraj.js

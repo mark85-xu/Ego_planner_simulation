@@ -1,8 +1,8 @@
 OpenDrone/planner/ego_planner_swarm
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig.cmake /home/lhxusang/catkin_ws/devel/share/ego_planner/cmake/ego_plannerConfig.cmake
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig-version.cmake /home/lhxusang/catkin_ws/devel/share/ego_planner/cmake/ego_plannerConfig-version.cmake
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/pkgconfig/ego_planner.pc /home/lhxusang/catkin_ws/devel/lib/pkgconfig/ego_planner.pc
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/ego_planner_node /home/lhxusang/catkin_ws/devel/lib/ego_planner/ego_planner_node
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/obj_generator /home/lhxusang/catkin_ws/devel/lib/ego_planner/obj_generator
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/traj_server /home/lhxusang/catkin_ws/devel/lib/ego_planner/traj_server
-/home/lhxusang/catkin_ws/devel/.private/ego_planner/lib/ego_planner/bridge_node /home/lhxusang/catkin_ws/devel/lib/ego_planner/bridge_node
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/pkgconfig/ego_planner.pc /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/ego_planner.pc
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/obj_generator /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/obj_generator
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/traj_server /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/traj_server
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/bridge_node /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/bridge_node
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/lib/ego_planner/ego_planner_node /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner/ego_planner_node
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig-version.cmake /home/fairyone/Ego_planner_simulation/devel/share/ego_planner/cmake/ego_plannerConfig-version.cmake
+/home/fairyone/Ego_planner_simulation/devel/.private/ego_planner/share/ego_planner/cmake/ego_plannerConfig.cmake /home/fairyone/Ego_planner_simulation/devel/share/ego_planner/cmake/ego_plannerConfig.cmake

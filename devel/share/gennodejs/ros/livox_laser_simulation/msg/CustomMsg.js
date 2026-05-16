@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/livox_laser_simulation/share/gennodejs/ros/livox_laser_simulation/msg/CustomMsg.js

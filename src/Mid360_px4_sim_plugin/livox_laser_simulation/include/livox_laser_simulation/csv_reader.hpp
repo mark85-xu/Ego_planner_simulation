@@ -21,6 +21,12 @@ class CsvReader {
             while (!file_stream.eof()) {
                 std::string line_str;
                 std::getline(file_stream, line_str, '\n');
+                if (line_str.empty()) {
+                    continue;
+                }
+                if (!line_str.empty() && line_str.back() == '\r') {
+                    line_str.pop_back();
+                }
                 std::stringstream line_stream;
                 line_stream << line_str;
                 std::vector<double> data;
@@ -28,10 +34,19 @@ class CsvReader {
                     while (!line_stream.eof()) {
                         std::string value;
                         std::getline(line_stream, value, ',');
+                        if (value.empty()) {
+                            continue;
+                        }
+                        if (!value.empty() && value.back() == '\r') {
+                            value.pop_back();
+                        }
                         data.push_back(std::stod(value));
                     }
                 } catch (...) {
                     std::cerr << "cannot convert str:" << line_str << "\n";
+                    continue;
+                }
+                if (data.empty()) {
                     continue;
                 }
                 datas.push_back(data);

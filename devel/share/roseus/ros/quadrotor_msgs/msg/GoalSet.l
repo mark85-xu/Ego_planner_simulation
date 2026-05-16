@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/quadrotor_msgs/share/roseus/ros/quadrotor_msgs/msg/GoalSet.l

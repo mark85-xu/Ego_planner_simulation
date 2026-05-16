@@ -39,7 +39,7 @@ include_directories(
         ${catkin_INCLUDE_DIRS}
         ${PCL_INCLUDE_DIRS}
 )
-
+include_directories(${CMAKE_CURRENT_BINARY_DIR})
 catkin_package(
         INCLUDE_DIRS include
         LIBRARIES livox_laser_simulation
@@ -47,6 +47,7 @@ catkin_package(
 )
 
 add_library(livox_laser_simulation SHARED src/livox_points_plugin.cpp src/livox_ode_multiray_shape.cpp)
+add_dependencies(livox_laser_simulation ${PROJECT_NAME}_generate_messages_cpp)
 target_link_libraries(livox_laser_simulation ${catkin_LIBRARIES} RayPlugin)
 
 target_link_libraries(livox_laser_simulation libprotobuf.so.9)

@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/multi_map_server/share/roseus/ros/multi_map_server/msg/SparseMap3D.l

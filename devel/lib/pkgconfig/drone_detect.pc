@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/drone_detect/lib/pkgconfig/drone_detect.pc

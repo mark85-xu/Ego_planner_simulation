@@ -1,10 +1,30 @@
-[ 10%] Built target depth_camera_processor
-[ 20%] Built target rect_other
-[ 30%] Built target rect_with_yaw
-[ 40%] Built target off_node_rc
-[ 50%] Built target offb_node
-[ 60%] Built target off_node
-[ 70%] Built target rect
-[ 80%] Built target waypoint
-[ 90%] Built target rect_rc
-[100%] Built target trigger_land
+[  5%] [32mBuilding CXX object CMakeFiles/offb_node.dir/src/basic_example/offb_node.cpp.o[0m
+[ 10%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/offb_node[0m
+[ 10%] Built target offb_node
+[ 15%] [32mBuilding CXX object CMakeFiles/off_node.dir/src/basic_example/off_node.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/off_node_rc.dir/src/basic_example/off_node_rc.cpp.o[0m
+[ 25%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/off_node[0m
+[ 25%] Built target off_node
+[ 30%] [32mBuilding CXX object CMakeFiles/rect_rc.dir/src/basic_example/rect_rc.cpp.o[0m
+[ 35%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/off_node_rc[0m
+[ 35%] Built target off_node_rc
+[ 40%] [32mBuilding CXX object CMakeFiles/rect.dir/src/basic_example/rect.cpp.o[0m
+[ 45%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/rect_rc[0m
+[ 45%] Built target rect_rc
+[ 50%] [32mBuilding CXX object CMakeFiles/rect_with_yaw.dir/src/basic_example/rect_with_yaw.cpp.o[0m
+[ 55%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/rect[0m
+[ 55%] Built target rect
+[ 60%] [32mBuilding CXX object CMakeFiles/rect_other.dir/src/basic_example/rect_other.cpp.o[0m
+[ 65%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/rect_with_yaw[0m
+[ 65%] Built target rect_with_yaw
+[ 75%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/rect_other[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/waypoint.dir/src/basic_example/waypoint.cpp.o[0m
+[ 75%] Built target rect_other
+[ 80%] [32mBuilding CXX object CMakeFiles/trigger_land.dir/src/trigger_land.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/trigger_land[0m
+[ 85%] Built target trigger_land
+[ 90%] [32mBuilding CXX object CMakeFiles/depth_camera_processor.dir/src/depth_camera_processor.cpp.o[0m
+[ 95%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/waypoint[0m
+[ 95%] Built target waypoint
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/opendrone/lib/opendrone/depth_camera_processor[0m
+[100%] Built target depth_camera_processor

@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/pid_controller/lib/pkgconfig/pid_controller.pc

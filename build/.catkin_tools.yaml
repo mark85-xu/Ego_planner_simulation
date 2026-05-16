@@ -1,0 +1,6 @@
+devel_space: /home/fairyone/Ego_planner_simulation/devel
+install: false
+install_space: /home/fairyone/Ego_planner_simulation/install
+profile: default
+source_space: /home/fairyone/Ego_planner_simulation/src
+workspace: /home/fairyone/Ego_planner_simulation

@@ -1,6 +1,6 @@
-Symlinking /home/lhxusang/catkin_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/lib/libmav_visualization.so
-Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/mav_visualization.pc
-Symlinking /home/lhxusang/catkin_ws/devel/lib/mav_visualization/hexacopter_publisher
-Symlinking /home/lhxusang/catkin_ws/devel/lib/mav_visualization/leica_publisher
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/libmav_visualization.so
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/mav_visualization.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/mav_visualization/hexacopter_publisher
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/mav_visualization/leica_publisher
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/mav_visualization/cmake/mav_visualizationConfig.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgsConfig-version.cmake

@@ -1,0 +1,2 @@
+set(airfar_planner_MESSAGE_FILES "/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/msg/NavNode.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/msg/NavGraph.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/msg/VisNode.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/msg/VisGraph.msg;/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/msg/RouteGoal.msg")
+set(airfar_planner_SERVICE_FILES "")

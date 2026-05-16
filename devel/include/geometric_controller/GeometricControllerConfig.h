@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/geometric_controller/include/geometric_controller/GeometricControllerConfig.h

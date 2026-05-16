@@ -1,0 +1,91 @@
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomPoint
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomMsg
+[ 20%] [34m[1mGenerating Lisp code from livox_laser_simulation/CustomPoint.msg[0m
+[ 20%] [34m[1mGenerating C++ code from livox_laser_simulation/CustomPoint.msg[0m
+[ 20%] [34m[1mGenerating Python from MSG livox_laser_simulation/CustomPoint[0m
+[ 26%] [34m[1mGenerating EusLisp code from livox_laser_simulation/CustomPoint.msg[0m
+[ 33%] [34m[1mGenerating Lisp code from livox_laser_simulation/CustomMsg.msg[0m
+[ 40%] [34m[1mGenerating EusLisp code from livox_laser_simulation/CustomMsg.msg[0m
+[ 46%] [34m[1mGenerating C++ code from livox_laser_simulation/CustomMsg.msg[0m
+[ 46%] Built target livox_laser_simulation_generate_messages_lisp
+[ 53%] [34m[1mGenerating Python from MSG livox_laser_simulation/CustomMsg[0m
+[ 60%] [34m[1mGenerating EusLisp manifest code for livox_laser_simulation[0m
+[ 60%] Built target livox_laser_simulation_generate_messages_cpp
+[ 66%] [34m[1mGenerating Javascript code from livox_laser_simulation/CustomPoint.msg[0m
+[ 73%] [34m[1mGenerating Javascript code from livox_laser_simulation/CustomMsg.msg[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/livox_laser_simulation.dir/src/livox_points_plugin.cpp.o[0m
+[ 86%] [34m[1mGenerating Python msg __init__.py for livox_laser_simulation[0m
+[ 86%] Built target livox_laser_simulation_generate_messages_nodejs
+[ 93%] [32mBuilding CXX object CMakeFiles/livox_laser_simulation.dir/src/livox_ode_multiray_shape.cpp.o[0m
+[ 93%] Built target livox_laser_simulation_generate_messages_py
+[ 93%] Built target livox_laser_simulation_generate_messages_eus
+[ 93%] Built target livox_laser_simulation_generate_messages
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:25[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:25:11:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing uint8_t = uint8_t[m[K’ is deprecated: use std::uint8_t instead of pcl::uint8_t [[01;35m[K-Wdeprecated-declarations[m[K]
+   25 |   uint8_t [01;35m[Ktag[m[K;        /**< Livox point tag   */
+      |           [01;35m[K^~~[m[K
+In file included from [01m[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10[m[K,
+                 from [01m[K/usr/include/pcl-1.10/pcl/conversions.h:46[m[K,
+                 from [01m[K/opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:6[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:[m[K [01;36m[Knote: [m[Kdeclared here
+   92 |   using [01;36m[Kuint8_t[m[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         [01;36m[K^~~~~~~[m[K
+In file included from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:25[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:26:11:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing uint8_t = uint8_t[m[K’ is deprecated: use std::uint8_t instead of pcl::uint8_t [[01;35m[K-Wdeprecated-declarations[m[K]
+   26 |   uint8_t [01;35m[Kline[m[K;       /**< Laser line id     */
+      |           [01;35m[K^~~~[m[K
+In file included from [01m[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10[m[K,
+                 from [01m[K/usr/include/pcl-1.10/pcl/conversions.h:46[m[K,
+                 from [01m[K/opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:6[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:[m[K [01;36m[Knote: [m[Kdeclared here
+   92 |   using [01;36m[Kuint8_t[m[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         [01;36m[K^~~~~~~[m[K
+In file included from [01m[K/usr/include/boost/preprocessor/tuple/elem.hpp:23[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/array/data.hpp:16[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/array/elem.hpp:15[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/iteration/iterate.hpp:17[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/iterate.hpp:15[m[K,
+                 from [01m[K/usr/include/boost/function.hpp:25[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/forwards.h:40[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/node_handle.h:31[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_points_plugin.h:7[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:5[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:39:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing uint8_t = uint8_t[m[K’ is deprecated: use std::uint8_t instead of pcl::uint8_t [[01;35m[K-Wdeprecated-declarations[m[K]
+   39 |                                    ([01;35m[Kuint8_t[m[K, tag, tag)
+      |                                     [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10[m[K,
+                 from [01m[K/usr/include/pcl-1.10/pcl/conversions.h:46[m[K,
+                 from [01m[K/opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:6[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:[m[K [01;36m[Knote: [m[Kdeclared here
+   92 |   using [01;36m[Kuint8_t[m[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         [01;36m[K^~~~~~~[m[K
+In file included from [01m[K/usr/include/boost/preprocessor/tuple/elem.hpp:23[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/array/data.hpp:16[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/array/elem.hpp:15[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/iteration/iterate.hpp:17[m[K,
+                 from [01m[K/usr/include/boost/preprocessor/iterate.hpp:15[m[K,
+                 from [01m[K/usr/include/boost/function.hpp:25[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/forwards.h:40[m[K,
+                 from [01m[K/opt/ros/noetic/include/ros/node_handle.h:31[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_points_plugin.h:7[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:5[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:40:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing uint8_t = uint8_t[m[K’ is deprecated: use std::uint8_t instead of pcl::uint8_t [[01;35m[K-Wdeprecated-declarations[m[K]
+   40 |                                    ([01;35m[Kuint8_t[m[K, line, line)
+      |                                     [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10[m[K,
+                 from [01m[K/usr/include/pcl-1.10/pcl/conversions.h:46[m[K,
+                 from [01m[K/opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/Mid360_px4_sim_plugin/livox_laser_simulation/src/livox_points_plugin.cpp:6[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:[m[K [01;36m[Knote: [m[Kdeclared here
+   92 |   using [01;36m[Kuint8_t[m[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         [01;36m[K^~~~~~~[m[K
+[100%] [32m[1mLinking CXX shared library /home/fairyone/Ego_planner_simulation/devel/.private/livox_laser_simulation/lib/liblivox_laser_simulation.so[0m
+[100%] Built target livox_laser_simulation

@@ -1,239 +1,148 @@
-[35m[1mScanning dependencies of target std_srvs_generate_messages_eus[0m
-[  0%] Built target std_srvs_generate_messages_eus
-[35m[1mScanning dependencies of target geometry_msgs_generate_messages_lisp[0m
-[  0%] Built target geometry_msgs_generate_messages_lisp
-[35m[1mScanning dependencies of target _airfar_planner_generate_messages_check_deps_VisGraph[0m
-[  0%] Built target _airfar_planner_generate_messages_check_deps_VisGraph
-[35m[1mScanning dependencies of target _airfar_planner_generate_messages_check_deps_VisNode[0m
-[  0%] Built target _airfar_planner_generate_messages_check_deps_VisNode
-[35m[1mScanning dependencies of target _airfar_planner_generate_messages_check_deps_NavGraph[0m
-[  0%] Built target _airfar_planner_generate_messages_check_deps_NavGraph
-[35m[1mScanning dependencies of target _airfar_planner_generate_messages_check_deps_NavNode[0m
-[  0%] Built target _airfar_planner_generate_messages_check_deps_NavNode
-[35m[1mScanning dependencies of target _airfar_planner_generate_messages_check_deps_RouteGoal[0m
 [  0%] Built target _airfar_planner_generate_messages_check_deps_RouteGoal
-[35m[1mScanning dependencies of target std_msgs_generate_messages_lisp[0m
-[  0%] Built target std_msgs_generate_messages_lisp
-[35m[1mScanning dependencies of target tf2_msgs_generate_messages_nodejs[0m
-[  0%] Built target tf2_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target tf2_msgs_generate_messages_lisp[0m
-[  0%] Built target tf2_msgs_generate_messages_lisp
-[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_py[0m
-[  0%] Built target actionlib_msgs_generate_messages_py
-[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_cpp[0m
-[  0%] Built target actionlib_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target actionlib_generate_messages_py[0m
-[  0%] Built target actionlib_generate_messages_py
-[35m[1mScanning dependencies of target actionlib_generate_messages_nodejs[0m
-[  0%] Built target actionlib_generate_messages_nodejs
-[35m[1mScanning dependencies of target actionlib_generate_messages_cpp[0m
-[  0%] Built target actionlib_generate_messages_cpp
-[35m[1mScanning dependencies of target tf_generate_messages_nodejs[0m
-[  0%] Built target tf_generate_messages_nodejs
-[35m[1mScanning dependencies of target tf_generate_messages_lisp[0m
-[  0%] Built target tf_generate_messages_lisp
-[35m[1mScanning dependencies of target tf_generate_messages_cpp[0m
-[  0%] Built target tf_generate_messages_cpp
-[35m[1mScanning dependencies of target topic_tools_generate_messages_nodejs[0m
-[  0%] Built target topic_tools_generate_messages_nodejs
-[35m[1mScanning dependencies of target topic_tools_generate_messages_lisp[0m
-[  0%] Built target topic_tools_generate_messages_lisp
-[35m[1mScanning dependencies of target topic_tools_generate_messages_eus[0m
-[  0%] Built target topic_tools_generate_messages_eus
-[35m[1mScanning dependencies of target geometry_msgs_generate_messages_eus[0m
-[  0%] Built target geometry_msgs_generate_messages_eus
-[35m[1mScanning dependencies of target sensor_msgs_generate_messages_cpp[0m
-[  0%] Built target sensor_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target pcl_msgs_generate_messages_cpp[0m
-[  0%] Built target pcl_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target std_msgs_generate_messages_py[0m
 [  0%] Built target std_msgs_generate_messages_py
-[35m[1mScanning dependencies of target std_msgs_generate_messages_cpp[0m
-[  0%] Built target std_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_nodejs[0m
-[  0%] Built target rosgraph_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target std_msgs_generate_messages_nodejs[0m
-[  0%] Built target std_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target nodelet_generate_messages_lisp[0m
-[  0%] Built target nodelet_generate_messages_lisp
-[35m[1mScanning dependencies of target actionlib_generate_messages_lisp[0m
-[  0%] Built target actionlib_generate_messages_lisp
-[35m[1mScanning dependencies of target roscpp_generate_messages_lisp[0m
-[  0%] Built target roscpp_generate_messages_lisp
-[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_eus[0m
-[  0%] Built target actionlib_msgs_generate_messages_eus
-[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_py[0m
-[  0%] Built target dynamic_reconfigure_generate_messages_py
-[35m[1mScanning dependencies of target std_srvs_generate_messages_cpp[0m
-[  0%] Built target std_srvs_generate_messages_cpp
-[35m[1mScanning dependencies of target tf_generate_messages_eus[0m
-[  0%] Built target tf_generate_messages_eus
-[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_lisp[0m
-[  0%] Built target rosgraph_msgs_generate_messages_lisp
-[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_py[0m
-[  0%] Built target rosgraph_msgs_generate_messages_py
-[35m[1mScanning dependencies of target topic_tools_generate_messages_py[0m
-[  0%] Built target topic_tools_generate_messages_py
-[35m[1mScanning dependencies of target roscpp_generate_messages_cpp[0m
-[  0%] Built target roscpp_generate_messages_cpp
-[35m[1mScanning dependencies of target geometry_msgs_generate_messages_nodejs[0m
-[  0%] Built target geometry_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target roscpp_generate_messages_py[0m
-[  0%] Built target roscpp_generate_messages_py
-[35m[1mScanning dependencies of target sensor_msgs_generate_messages_nodejs[0m
-[  0%] Built target sensor_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target tf2_msgs_generate_messages_py[0m
-[  0%] Built target tf2_msgs_generate_messages_py
-[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_nodejs[0m
-[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
-[35m[1mScanning dependencies of target bond_generate_messages_cpp[0m
-[  0%] Built target bond_generate_messages_cpp
-[35m[1mScanning dependencies of target bond_generate_messages_eus[0m
-[  0%] Built target bond_generate_messages_eus
-[35m[1mScanning dependencies of target nodelet_topic_tools_gencfg[0m
-[  0%] Built target nodelet_topic_tools_gencfg
-[35m[1mScanning dependencies of target sensor_msgs_generate_messages_eus[0m
-[  0%] Built target sensor_msgs_generate_messages_eus
-[35m[1mScanning dependencies of target sensor_msgs_generate_messages_lisp[0m
-[35m[1mScanning dependencies of target bond_generate_messages_lisp[0m
-[  0%] Built target sensor_msgs_generate_messages_lisp
-[  0%] Built target bond_generate_messages_lisp
-[35m[1mScanning dependencies of target roscpp_generate_messages_eus[0m
-[  0%] Built target roscpp_generate_messages_eus
-[35m[1mScanning dependencies of target geometry_msgs_generate_messages_cpp[0m
-[  0%] Built target geometry_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target tf2_msgs_generate_messages_eus[0m
-[  0%] Built target tf2_msgs_generate_messages_eus
-[35m[1mScanning dependencies of target sensor_msgs_generate_messages_py[0m
-[35m[1mScanning dependencies of target geometry_msgs_generate_messages_py[0m
-[  0%] Built target sensor_msgs_generate_messages_py
 [  0%] Built target geometry_msgs_generate_messages_py
-[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_nodejs[0m
-[  0%] Built target actionlib_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_lisp[0m
-[  0%] Built target actionlib_msgs_generate_messages_lisp
-[35m[1mScanning dependencies of target tf_generate_messages_py[0m
-[  0%] Built target tf_generate_messages_py
-[35m[1mScanning dependencies of target std_msgs_generate_messages_eus[0m
+[  0%] Built target _airfar_planner_generate_messages_check_deps_NavNode
+[  0%] Built target _airfar_planner_generate_messages_check_deps_NavGraph
+[  0%] Built target _airfar_planner_generate_messages_check_deps_VisNode
+[  0%] Built target _airfar_planner_generate_messages_check_deps_VisGraph
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
 [  0%] Built target std_msgs_generate_messages_eus
-[35m[1mScanning dependencies of target airfar_planner_generate_messages_cpp[0m
-[  2%] [34m[1mGenerating C++ code from airfar_planner/NavNode.msg[0m
-[  4%] [34m[1mGenerating C++ code from airfar_planner/NavGraph.msg[0m
-[  7%] [34m[1mGenerating C++ code from airfar_planner/VisNode.msg[0m
-[  9%] [34m[1mGenerating C++ code from airfar_planner/VisGraph.msg[0m
-[ 12%] [34m[1mGenerating C++ code from airfar_planner/RouteGoal.msg[0m
-[35m[1mScanning dependencies of target roscpp_generate_messages_nodejs[0m
-[ 12%] Built target airfar_planner_generate_messages_cpp
-[ 12%] Built target roscpp_generate_messages_nodejs
-[35m[1mScanning dependencies of target actionlib_generate_messages_eus[0m
-[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_cpp[0m
-[35m[1mScanning dependencies of target std_srvs_generate_messages_py[0m
-[ 12%] Built target rosgraph_msgs_generate_messages_cpp
-[ 12%] Built target actionlib_generate_messages_eus
-[ 12%] Built target std_srvs_generate_messages_py
-[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_eus[0m
-[35m[1mScanning dependencies of target pcl_ros_gencfg[0m
-[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_cpp[0m
-[ 12%] Built target rosgraph_msgs_generate_messages_eus
-[ 12%] Built target dynamic_reconfigure_generate_messages_cpp
-[ 12%] Built target pcl_ros_gencfg
-[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_eus[0m
-[35m[1mScanning dependencies of target dynamic_reconfigure_gencfg[0m
-[35m[1mScanning dependencies of target nodelet_generate_messages_cpp[0m
-[ 12%] Built target dynamic_reconfigure_generate_messages_eus
-[ 12%] Built target nodelet_generate_messages_cpp
-[35m[1mScanning dependencies of target tf2_msgs_generate_messages_cpp[0m
-[ 12%] Built target dynamic_reconfigure_gencfg
-[ 12%] Built target tf2_msgs_generate_messages_cpp
-[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_lisp[0m
-[35m[1mScanning dependencies of target std_srvs_generate_messages_lisp[0m
-[ 12%] Built target dynamic_reconfigure_generate_messages_lisp
-[ 12%] Built target std_srvs_generate_messages_lisp
-[35m[1mScanning dependencies of target nodelet_generate_messages_eus[0m
-[35m[1mScanning dependencies of target nodelet_generate_messages_nodejs[0m
-[35m[1mScanning dependencies of target bond_generate_messages_nodejs[0m
-[ 12%] Built target nodelet_generate_messages_eus
-[ 12%] Built target nodelet_generate_messages_nodejs
-[ 12%] Built target bond_generate_messages_nodejs
-[35m[1mScanning dependencies of target std_srvs_generate_messages_nodejs[0m
-[35m[1mScanning dependencies of target nodelet_generate_messages_py[0m
-[ 12%] Built target std_srvs_generate_messages_nodejs
-[35m[1mScanning dependencies of target airfar_planner_generate_messages_eus[0m
-[ 12%] Built target nodelet_generate_messages_py
-[ 14%] [34m[1mGenerating EusLisp code from airfar_planner/NavNode.msg[0m
-[35m[1mScanning dependencies of target pcl_msgs_generate_messages_eus[0m
-[35m[1mScanning dependencies of target bond_generate_messages_py[0m
-[ 14%] Built target pcl_msgs_generate_messages_eus
-[ 14%] Built target bond_generate_messages_py
-[35m[1mScanning dependencies of target topic_tools_generate_messages_cpp[0m
-[35m[1mScanning dependencies of target pcl_msgs_generate_messages_nodejs[0m
-[ 14%] Built target topic_tools_generate_messages_cpp
-[ 14%] Built target pcl_msgs_generate_messages_nodejs
-[35m[1mScanning dependencies of target pcl_msgs_generate_messages_lisp[0m
-[35m[1mScanning dependencies of target pcl_msgs_generate_messages_py[0m
-[ 17%] [34m[1mGenerating EusLisp code from airfar_planner/NavGraph.msg[0m
-[ 17%] Built target pcl_msgs_generate_messages_lisp
-[ 17%] Built target pcl_msgs_generate_messages_py
-[ 19%] [34m[1mGenerating EusLisp code from airfar_planner/VisNode.msg[0m
-[35m[1mScanning dependencies of target airfar_planner_generate_messages_py[0m
-[ 21%] [34m[1mGenerating Python from MSG airfar_planner/NavNode[0m
-[ 24%] [34m[1mGenerating EusLisp code from airfar_planner/VisGraph.msg[0m
-[ 26%] [34m[1mGenerating EusLisp code from airfar_planner/RouteGoal.msg[0m
-[ 29%] [34m[1mGenerating Python from MSG airfar_planner/NavGraph[0m
-[ 31%] [34m[1mGenerating EusLisp manifest code for airfar_planner[0m
-[ 34%] [34m[1mGenerating Python from MSG airfar_planner/VisNode[0m
-[ 36%] [34m[1mGenerating Python from MSG airfar_planner/VisGraph[0m
-[ 39%] [34m[1mGenerating Python from MSG airfar_planner/RouteGoal[0m
-[ 41%] [34m[1mGenerating Python msg __init__.py for airfar_planner[0m
-[ 41%] Built target airfar_planner_generate_messages_py
-[35m[1mScanning dependencies of target airfar_planner_generate_messages_nodejs[0m
-[35m[1mScanning dependencies of target airfar_planner_generate_messages_lisp[0m
-[ 43%] [34m[1mGenerating Javascript code from airfar_planner/NavNode.msg[0m
-[ 46%] [34m[1mGenerating Lisp code from airfar_planner/NavNode.msg[0m
-[ 48%] [34m[1mGenerating Javascript code from airfar_planner/NavGraph.msg[0m
-[ 48%] Built target airfar_planner_generate_messages_eus
-[ 51%] [34m[1mGenerating Javascript code from airfar_planner/VisNode.msg[0m
-[ 53%] [34m[1mGenerating Lisp code from airfar_planner/NavGraph.msg[0m
-[ 56%] [34m[1mGenerating Javascript code from airfar_planner/VisGraph.msg[0m
-[ 58%] [34m[1mGenerating Javascript code from airfar_planner/RouteGoal.msg[0m
-[ 60%] [34m[1mGenerating Lisp code from airfar_planner/VisNode.msg[0m
-[ 63%] [34m[1mGenerating Lisp code from airfar_planner/VisGraph.msg[0m
-[ 65%] [34m[1mGenerating Lisp code from airfar_planner/RouteGoal.msg[0m
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target pcl_ros_gencfg
+[  0%] Built target dynamic_reconfigure_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_generate_messages_lisp
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target dynamic_reconfigure_gencfg
+[  0%] Built target nodelet_generate_messages_cpp
+[  0%] Built target nodelet_generate_messages_eus
+[  0%] Built target nodelet_generate_messages_lisp
+[  0%] Built target nodelet_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_py
+[  0%] Built target bond_generate_messages_cpp
+[  0%] Built target bond_generate_messages_eus
+[  0%] Built target bond_generate_messages_lisp
+[  0%] Built target bond_generate_messages_nodejs
+[  0%] Built target bond_generate_messages_py
+[  0%] Built target nodelet_topic_tools_gencfg
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target pcl_msgs_generate_messages_eus
+[  0%] Built target pcl_msgs_generate_messages_lisp
+[  0%] Built target pcl_msgs_generate_messages_nodejs
+[  0%] Built target pcl_msgs_generate_messages_py
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target topic_tools_generate_messages_cpp
+[  0%] Built target topic_tools_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_lisp
+[  0%] Built target topic_tools_generate_messages_nodejs
+[  0%] Built target topic_tools_generate_messages_py
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_py
+[  2%] [34m[1mGenerating Python from MSG airfar_planner/NavNode[0m
+[  4%] [34m[1mGenerating Python from MSG airfar_planner/NavGraph[0m
+[  7%] [34m[1mGenerating Python from MSG airfar_planner/VisNode[0m
+[  9%] [34m[1mGenerating Python from MSG airfar_planner/VisGraph[0m
+[ 12%] [34m[1mGenerating Python from MSG airfar_planner/RouteGoal[0m
+[ 14%] [34m[1mGenerating Python msg __init__.py for airfar_planner[0m
+[ 14%] Built target airfar_planner_generate_messages_py
+[ 17%] [34m[1mGenerating C++ code from airfar_planner/NavNode.msg[0m
+[ 19%] [34m[1mGenerating C++ code from airfar_planner/NavGraph.msg[0m
+[ 21%] [34m[1mGenerating C++ code from airfar_planner/VisNode.msg[0m
+[ 24%] [34m[1mGenerating C++ code from airfar_planner/VisGraph.msg[0m
+[ 26%] [34m[1mGenerating C++ code from airfar_planner/RouteGoal.msg[0m
+[ 26%] Built target airfar_planner_generate_messages_cpp
+[ 29%] [34m[1mGenerating EusLisp code from airfar_planner/NavNode.msg[0m
+[ 31%] [34m[1mGenerating EusLisp code from airfar_planner/NavGraph.msg[0m
+[ 34%] [34m[1mGenerating EusLisp code from airfar_planner/VisNode.msg[0m
+[ 36%] [34m[1mGenerating EusLisp code from airfar_planner/VisGraph.msg[0m
+[ 39%] [34m[1mGenerating EusLisp code from airfar_planner/RouteGoal.msg[0m
+[ 41%] [34m[1mGenerating EusLisp manifest code for airfar_planner[0m
+[ 41%] Built target airfar_planner_generate_messages_eus
+[ 43%] [34m[1mGenerating Lisp code from airfar_planner/NavNode.msg[0m
+[ 46%] [34m[1mGenerating Lisp code from airfar_planner/NavGraph.msg[0m
+[ 48%] [34m[1mGenerating Lisp code from airfar_planner/VisNode.msg[0m
+[ 51%] [34m[1mGenerating Lisp code from airfar_planner/VisGraph.msg[0m
+[ 53%] [34m[1mGenerating Lisp code from airfar_planner/RouteGoal.msg[0m
+[ 53%] Built target airfar_planner_generate_messages_lisp
+[ 56%] [34m[1mGenerating Javascript code from airfar_planner/NavNode.msg[0m
+[ 58%] [34m[1mGenerating Javascript code from airfar_planner/NavGraph.msg[0m
+[ 60%] [34m[1mGenerating Javascript code from airfar_planner/VisNode.msg[0m
+[ 63%] [34m[1mGenerating Javascript code from airfar_planner/VisGraph.msg[0m
+[ 65%] [34m[1mGenerating Javascript code from airfar_planner/RouteGoal.msg[0m
 [ 65%] Built target airfar_planner_generate_messages_nodejs
-[ 65%] Built target airfar_planner_generate_messages_lisp
-[35m[1mScanning dependencies of target airfar_planner_generate_messages[0m
-[35m[1mScanning dependencies of target graph_decoder[0m
-[35m[1mScanning dependencies of target airfar_planner[0m
 [ 65%] Built target airfar_planner_generate_messages
-[ 68%] [32mBuilding CXX object CMakeFiles/graph_decoder.dir/src/decoder_node.cpp.o[0m
-[ 70%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/airfar_planner.cpp.o[0m
-[ 73%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/dynamic_graph.cpp.o[0m
-[ 75%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/planner_visualizer.cpp.o[0m
-[ 78%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/utility.cpp.o[0m
-[ 80%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/graph_planner.cpp.o[0m
-[ 82%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/contour_detector.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/airfar_planner.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/dynamic_graph.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/planner_visualizer.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/utility.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/graph_planner.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/contour_detector.cpp.o[0m
 In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:40[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/include/airfar_planner/utility.h:5[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/include/airfar_planner/graph_planner.h:4[m[K,
-                 from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:9[m[K:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:[m[K In member function ‘[01m[Kvoid GraphPlanner::recheckPath(const NavNodePtr&, PointStack&, NodePtrStack&)[m[K’:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:352:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 9 has type ‘[01m[Kstd::size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/include/airfar_planner/utility.h:5[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/include/airfar_planner/graph_planner.h:4[m[K,
+                 from [01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:9[m[K:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:[m[K In member function ‘[01m[Kvoid GraphPlanner::recheckPath(const NavNodePtr&, PointStack&, NodePtrStack&)[m[K’:
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:352:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 9 has type ‘[01m[Kstd::size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
   352 |         ROS_ERROR([01;35m[K"GP: recheck path, remove nodes from %d to %d"[m[K, 1, [32m[Knav_idx - 1[m[K);
       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K     [32m[K~~~~~~~~~~~[m[K
       |                                                                              [32m[K|[m[K
       |                                                                              [32m[Kstd::size_t {aka long unsigned int}[m[K
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:352:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[01m[K/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/src/graph_planner.cpp:352:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
   352 |         ROS_ERROR("GP: recheck path, remove nodes from %d to [01;36m[K%d[m[K", 1, nav_idx - 1);
       |                                                              [01;36m[K~^[m[K
       |                                                               [01;36m[K|[m[K
       |                                                               [01;36m[Kint[m[K
       |                                                              [32m[K%ld[m[K
-[ 85%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/airfar_planner/lib/airfar_planner/graph_decoder[0m
-[ 87%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/contour_graph.cpp.o[0m
-[ 87%] Built target graph_decoder
-[ 90%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/map_handler.cpp.o[0m
-[ 92%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/scan_handler.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/contour_graph.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/graph_decoder.dir/src/decoder_node.cpp.o[0m
+[ 87%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/map_handler.cpp.o[0m
+[ 90%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/scan_handler.cpp.o[0m
+[ 92%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/airfar_planner/lib/airfar_planner/graph_decoder[0m
+[ 92%] Built target graph_decoder
 [ 95%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/graph_msger.cpp.o[0m
 [ 97%] [32mBuilding CXX object CMakeFiles/airfar_planner.dir/src/terrain_planner.cpp.o[0m
-[100%] [32m[1mLinking CXX executable /home/lhxusang/catkin_ws/devel/.private/airfar_planner/lib/airfar_planner/airfar_planner[0m
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/airfar_planner/lib/airfar_planner/airfar_planner[0m
 [100%] Built target airfar_planner

@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/devel/.private/controller_msgs
+
+Name: controller_msgs
+Description: Description of controller_msgs
+Version: 0.0.1
+Cflags: -I/home/fairyone/Ego_planner_simulation/devel/.private/controller_msgs/include -I/home/fairyone/Ego_planner_simulation/src/OpenDrone/utils/controller_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs sensor_msgs message_runtime std_msgs

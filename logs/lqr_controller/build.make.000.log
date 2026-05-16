@@ -1,10 +1,91 @@
-[35m[1mScanning dependencies of target lqr_controller_node[0m
-[ 16%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o[0m
-In file included from [01m[K/home/lhxusang/catkin_ws/src/OpenDrone/controller/lqr_controller/src/lqr_controller_node.cpp:2[m[K:
-[01m[K/home/lhxusang/catkin_ws/src/OpenDrone/controller/lqr_controller/include/lqr_controller/lqr_controller.hpp:19:10:[m[K [01;31m[Kfatal error: [m[Klqr_controller/LqrControllerConfig.h: 没有那个文件或目录
-   19 | #include [01;31m[K"lqr_controller/LqrControllerConfig.h"[m[K
-      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
-compilation terminated.
-make[2]: *** [CMakeFiles/lqr_controller_node.dir/build.make:63：CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o] 错误 1
-make[1]: *** [CMakeFiles/Makefile2:223：CMakeFiles/lqr_controller_node.dir/all] 错误 2
-make: *** [Makefile:141：all] 错误 2
+[ 16%] [34m[1mGenerating dynamic reconfigure files from cfg/LqrController.cfg: /home/fairyone/Ego_planner_simulation/devel/.private/lqr_controller/include/lqr_controller/LqrControllerConfig.h /home/fairyone/Ego_planner_simulation/devel/.private/lqr_controller/lib/python3/dist-packages/lqr_controller/cfg/LqrControllerConfig.py[0m
+Generating reconfiguration files for LqrController in lqr_controller
+Wrote header file in /home/fairyone/Ego_planner_simulation/devel/.private/lqr_controller/include/lqr_controller/LqrControllerConfig.h
+[ 16%] Built target lqr_controller_gencfg
+[ 16%] Built target roscpp_generate_messages_cpp
+[ 16%] Built target roscpp_generate_messages_eus
+[ 16%] Built target roscpp_generate_messages_lisp
+[ 16%] Built target roscpp_generate_messages_nodejs
+[ 16%] Built target roscpp_generate_messages_py
+[ 16%] Built target rosgraph_msgs_generate_messages_cpp
+[ 16%] Built target rosgraph_msgs_generate_messages_eus
+[ 16%] Built target rosgraph_msgs_generate_messages_lisp
+[ 16%] Built target rosgraph_msgs_generate_messages_nodejs
+[ 16%] Built target rosgraph_msgs_generate_messages_py
+[ 16%] Built target std_msgs_generate_messages_cpp
+[ 16%] Built target std_msgs_generate_messages_eus
+[ 16%] Built target std_msgs_generate_messages_lisp
+[ 16%] Built target std_msgs_generate_messages_nodejs
+[ 16%] Built target std_msgs_generate_messages_py
+[ 16%] Built target diagnostic_msgs_generate_messages_cpp
+[ 16%] Built target diagnostic_msgs_generate_messages_eus
+[ 16%] Built target diagnostic_msgs_generate_messages_lisp
+[ 16%] Built target diagnostic_msgs_generate_messages_nodejs
+[ 16%] Built target diagnostic_msgs_generate_messages_py
+[ 16%] Built target geometry_msgs_generate_messages_cpp
+[ 16%] Built target geometry_msgs_generate_messages_eus
+[ 16%] Built target geometry_msgs_generate_messages_lisp
+[ 16%] Built target geometry_msgs_generate_messages_nodejs
+[ 16%] Built target geometry_msgs_generate_messages_py
+[ 16%] Built target geographic_msgs_generate_messages_cpp
+[ 16%] Built target geographic_msgs_generate_messages_eus
+[ 16%] Built target geographic_msgs_generate_messages_lisp
+[ 16%] Built target geographic_msgs_generate_messages_nodejs
+[ 16%] Built target geographic_msgs_generate_messages_py
+[ 16%] Built target uuid_msgs_generate_messages_cpp
+[ 16%] Built target uuid_msgs_generate_messages_eus
+[ 16%] Built target uuid_msgs_generate_messages_lisp
+[ 16%] Built target uuid_msgs_generate_messages_nodejs
+[ 16%] Built target uuid_msgs_generate_messages_py
+[ 16%] Built target mavros_msgs_generate_messages_cpp
+[ 16%] Built target mavros_msgs_generate_messages_eus
+[ 16%] Built target mavros_msgs_generate_messages_lisp
+[ 16%] Built target mavros_msgs_generate_messages_nodejs
+[ 16%] Built target mavros_msgs_generate_messages_py
+[ 16%] Built target sensor_msgs_generate_messages_cpp
+[ 16%] Built target sensor_msgs_generate_messages_eus
+[ 16%] Built target sensor_msgs_generate_messages_lisp
+[ 16%] Built target sensor_msgs_generate_messages_nodejs
+[ 16%] Built target sensor_msgs_generate_messages_py
+[ 16%] Built target nav_msgs_generate_messages_cpp
+[ 16%] Built target nav_msgs_generate_messages_eus
+[ 16%] Built target nav_msgs_generate_messages_lisp
+[ 16%] Built target nav_msgs_generate_messages_nodejs
+[ 16%] Built target nav_msgs_generate_messages_py
+[ 16%] Built target actionlib_msgs_generate_messages_cpp
+[ 16%] Built target actionlib_msgs_generate_messages_eus
+[ 16%] Built target actionlib_msgs_generate_messages_lisp
+[ 16%] Built target actionlib_msgs_generate_messages_nodejs
+[ 16%] Built target actionlib_msgs_generate_messages_py
+[ 16%] Built target actionlib_generate_messages_cpp
+[ 16%] Built target actionlib_generate_messages_eus
+[ 16%] Built target actionlib_generate_messages_lisp
+[ 16%] Built target actionlib_generate_messages_nodejs
+[ 16%] Built target actionlib_generate_messages_py
+[ 16%] Built target tf2_msgs_generate_messages_cpp
+[ 16%] Built target tf2_msgs_generate_messages_eus
+[ 16%] Built target tf2_msgs_generate_messages_lisp
+[ 16%] Built target tf2_msgs_generate_messages_nodejs
+[ 16%] Built target tf2_msgs_generate_messages_py
+[ 16%] Built target trajectory_msgs_generate_messages_cpp
+[ 16%] Built target trajectory_msgs_generate_messages_eus
+[ 16%] Built target trajectory_msgs_generate_messages_lisp
+[ 16%] Built target trajectory_msgs_generate_messages_nodejs
+[ 16%] Built target trajectory_msgs_generate_messages_py
+[ 16%] Built target std_srvs_generate_messages_cpp
+[ 16%] Built target std_srvs_generate_messages_eus
+[ 16%] Built target std_srvs_generate_messages_lisp
+[ 16%] Built target std_srvs_generate_messages_nodejs
+[ 16%] Built target std_srvs_generate_messages_py
+[ 16%] Built target dynamic_reconfigure_generate_messages_cpp
+[ 16%] Built target dynamic_reconfigure_generate_messages_eus
+[ 16%] Built target dynamic_reconfigure_generate_messages_lisp
+[ 16%] Built target dynamic_reconfigure_generate_messages_nodejs
+[ 16%] Built target dynamic_reconfigure_generate_messages_py
+[ 16%] Built target dynamic_reconfigure_gencfg
+[ 33%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_controller.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_quaternion.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/lqr_controller_node.dir/src/lqr_euler.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/lqr_controller/lib/lqr_controller/lqr_controller_node[0m
+[100%] Built target lqr_controller_node

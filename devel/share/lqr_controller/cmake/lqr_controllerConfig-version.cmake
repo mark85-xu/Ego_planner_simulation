@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/lqr_controller/share/lqr_controller/cmake/lqr_controllerConfig-version.cmake

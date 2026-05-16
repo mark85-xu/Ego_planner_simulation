@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_visualization/lib/pkgconfig/mav_visualization.pc

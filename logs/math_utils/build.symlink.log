@@ -1,3 +1,3 @@
-Linked: (/home/lhxusang/catkin_ws/devel/.private/math_utils/share/math_utils/cmake/math_utilsConfig-version.cmake, /home/lhxusang/catkin_ws/devel/share/math_utils/cmake/math_utilsConfig-version.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/math_utils/share/math_utils/cmake/math_utilsConfig.cmake, /home/lhxusang/catkin_ws/devel/share/math_utils/cmake/math_utilsConfig.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/math_utils/lib/pkgconfig/math_utils.pc, /home/lhxusang/catkin_ws/devel/lib/pkgconfig/math_utils.pc)
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/math_utils.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/math_utils/cmake/math_utilsConfig.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/math_utils/cmake/math_utilsConfig-version.cmake

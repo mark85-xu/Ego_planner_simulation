@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_nonlinear_mpc/share/mav_nonlinear_mpc/cmake/mav_nonlinear_mpcConfig.cmake

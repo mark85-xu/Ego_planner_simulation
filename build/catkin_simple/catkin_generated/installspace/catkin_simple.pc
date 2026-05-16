@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/install
+
+Name: catkin_simple
+Description: Description of catkin_simple
+Version: 0.1.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: catkin

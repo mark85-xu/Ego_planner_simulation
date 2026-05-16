@@ -268,13 +268,16 @@ roslaunch opendrone sitl_ego_planner.launch
 
 [Tfly6/Mid360_px4_sim_plugin: Plugin for the simulation of the Livox Mid-360 in Gazebo](https://github.com/Tfly6/Mid360_px4_sim_plugin)
 
-- 终端一：启动gazebo仿真
+- 终端一：一键启动 Mid360 仿真
 
 ```bash
-使用前将catkin的outdoor_mid360.launch拷贝到px4对应的/launch文件夹下
-source ~/.bashrc
-roslaunch px4 outdoor_mid360.launch # 用自己的也行
+cd ~/Ego_planner_simulation/src/OpenDrone
+./shell/start_mid360.sh
 ```
+
+这个脚本会自动同步 `outdoor_mid360.launch` 到 PX4 的 `launch` 目录，并按正确顺序 source ROS、Ego 工作区和 PX4 的 Gazebo 环境。
+
+如果后面看到 `map` 和 `livox_link` 不在同一棵 TF 树里，通常表示 PX4/MAVROS 还没有发布 `map -> base_link` 的位姿；这时先检查 `/mavros/state` 是否已连接，以及 `/mavros/local_position/pose` 是否已经有数据。
 
 - 终端二：启动 geometric_controller
 

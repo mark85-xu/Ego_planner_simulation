@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/devel/.private/airfar_planner
+
+Name: airfar_planner
+Description: Description of airfar_planner
+Version: 0.0.1
+Cflags: -I/home/fairyone/Ego_planner_simulation/devel/.private/airfar_planner/include -I/home/fairyone/Ego_planner_simulation/src/OpenDrone/planner/airfar_planner/include
+Libs: -L${prefix}/lib -lairfar_planner
+Requires: roscpp std_msgs sensor_msgs pcl_ros message_runtime

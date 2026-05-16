@@ -1,5 +1,5 @@
 OpenDrone/utils/rviz_plugins
-/home/lhxusang/catkin_ws/devel/.private/rviz_plugins/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake /home/lhxusang/catkin_ws/devel/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake
-/home/lhxusang/catkin_ws/devel/.private/rviz_plugins/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake /home/lhxusang/catkin_ws/devel/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake
-/home/lhxusang/catkin_ws/devel/.private/rviz_plugins/lib/librviz_plugins.so /home/lhxusang/catkin_ws/devel/lib/librviz_plugins.so
-/home/lhxusang/catkin_ws/devel/.private/rviz_plugins/lib/pkgconfig/rviz_plugins.pc /home/lhxusang/catkin_ws/devel/lib/pkgconfig/rviz_plugins.pc
+/home/fairyone/Ego_planner_simulation/devel/.private/rviz_plugins/lib/librviz_plugins.so /home/fairyone/Ego_planner_simulation/devel/lib/librviz_plugins.so
+/home/fairyone/Ego_planner_simulation/devel/.private/rviz_plugins/lib/pkgconfig/rviz_plugins.pc /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/rviz_plugins.pc
+/home/fairyone/Ego_planner_simulation/devel/.private/rviz_plugins/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake /home/fairyone/Ego_planner_simulation/devel/share/rviz_plugins/cmake/rviz_pluginsConfig.cmake
+/home/fairyone/Ego_planner_simulation/devel/.private/rviz_plugins/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake /home/fairyone/Ego_planner_simulation/devel/share/rviz_plugins/cmake/rviz_pluginsConfig-version.cmake

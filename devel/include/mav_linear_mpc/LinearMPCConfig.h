@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/mav_linear_mpc/include/mav_linear_mpc/LinearMPCConfig.h

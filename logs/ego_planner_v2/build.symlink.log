@@ -1,7 +1,7 @@
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/share/ego_planner_v2/cmake/ego_planner_v2Config.cmake, /home/lhxusang/catkin_ws/devel/share/ego_planner_v2/cmake/ego_planner_v2Config.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/share/ego_planner_v2/cmake/ego_planner_v2Config-version.cmake, /home/lhxusang/catkin_ws/devel/share/ego_planner_v2/cmake/ego_planner_v2Config-version.cmake)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/pkgconfig/ego_planner_v2.pc, /home/lhxusang/catkin_ws/devel/lib/pkgconfig/ego_planner_v2.pc)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/ego_planner_v2/traj2odom_node, /home/lhxusang/catkin_ws/devel/lib/ego_planner_v2/traj2odom_node)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/ego_planner_v2/traj_server_v2, /home/lhxusang/catkin_ws/devel/lib/ego_planner_v2/traj_server_v2)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/ego_planner_v2/ego_planner_node_v2, /home/lhxusang/catkin_ws/devel/lib/ego_planner_v2/ego_planner_node_v2)
-Linked: (/home/lhxusang/catkin_ws/devel/.private/ego_planner_v2/lib/ego_planner_v2/bridge_node_udp, /home/lhxusang/catkin_ws/devel/lib/ego_planner_v2/bridge_node_udp)
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/ego_planner_v2.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner_v2/bridge_node_udp
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner_v2/traj2odom_node
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner_v2/traj_server_v2
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/ego_planner_v2/ego_planner_node_v2
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/ego_planner_v2/cmake/ego_planner_v2Config.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/ego_planner_v2/cmake/ego_planner_v2Config-version.cmake

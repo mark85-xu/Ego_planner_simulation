@@ -1,6 +1,6 @@
-Symlinking /home/lhxusang/catkin_ws/devel/share/fast_planner/cmake/fast_plannerConfig.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/share/fast_planner/cmake/fast_plannerConfig-version.cmake
-Symlinking /home/lhxusang/catkin_ws/devel/lib/pkgconfig/fast_planner.pc
-Symlinking /home/lhxusang/catkin_ws/devel/lib/fast_planner/obj_generator
-Symlinking /home/lhxusang/catkin_ws/devel/lib/fast_planner/fast_planner_node
-Symlinking /home/lhxusang/catkin_ws/devel/lib/fast_planner/fast_planner_traj_server
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/fast_planner/fast_planner_traj_server
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/fast_planner/obj_generator
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/fast_planner/fast_planner_node
+Symlinking /home/fairyone/Ego_planner_simulation/devel/lib/pkgconfig/fast_planner.pc
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/fast_planner/cmake/fast_plannerConfig-version.cmake
+Symlinking /home/fairyone/Ego_planner_simulation/devel/share/fast_planner/cmake/fast_plannerConfig.cmake

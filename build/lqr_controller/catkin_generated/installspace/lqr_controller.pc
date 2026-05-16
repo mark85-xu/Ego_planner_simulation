@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/install
+
+Name: lqr_controller
+Description: Description of lqr_controller
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 

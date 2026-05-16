@@ -1,0 +1,8 @@
+prefix=/home/fairyone/Ego_planner_simulation/install
+
+Name: fast_planner
+Description: Description of fast_planner
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lfast_planner
+Requires: message_runtime visualization_msgs

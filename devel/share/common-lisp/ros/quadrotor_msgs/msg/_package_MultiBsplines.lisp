@@ -1,0 +1,1 @@
+/home/fairyone/Ego_planner_simulation/devel/.private/quadrotor_msgs/share/common-lisp/ros/quadrotor_msgs/msg/_package_MultiBsplines.lisp

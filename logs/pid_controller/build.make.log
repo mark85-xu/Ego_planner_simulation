@@ -1,2 +1,8 @@
+[ 25%] [34m[1mGenerating dynamic reconfigure files from cfg/PidController.cfg: /home/fairyone/Ego_planner_simulation/devel/.private/pid_controller/include/pid_controller/PidControllerConfig.h /home/fairyone/Ego_planner_simulation/devel/.private/pid_controller/lib/python3/dist-packages/pid_controller/cfg/PidControllerConfig.py[0m
+Generating reconfiguration files for PidController in pid_controller
+Wrote header file in /home/fairyone/Ego_planner_simulation/devel/.private/pid_controller/include/pid_controller/PidControllerConfig.h
 [ 25%] Built target pid_controller_gencfg
+[ 50%] [32mBuilding CXX object CMakeFiles/pid_controller_node.dir/src/pid_control_node.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/pid_controller_node.dir/src/pid_control.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/fairyone/Ego_planner_simulation/devel/.private/pid_controller/lib/pid_controller/pid_controller_node[0m
 [100%] Built target pid_controller_node
